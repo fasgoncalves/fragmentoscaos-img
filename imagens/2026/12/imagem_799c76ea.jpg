@@ -1,0 +1,2047 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<link rel="profile" href="https://gmpg.org/xfn/11">
+
+<title>Fragmentos do Caos &#8211; francis.goncalves@gmail.com</title>
+<meta name='robots' content='max-image-preview:large' />
+<link rel='dns-prefetch' href='//translate.google.com' />
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel="alternate" type="application/rss+xml" title="Fragmentos do Caos &raquo; Feed" href="https://www.fragmentoscaos.eu/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Fragmentos do Caos &raquo; Feed de comentários" href="https://www.fragmentoscaos.eu/comments/feed/" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<link rel='stylesheet' id='post-views-counter-frontend-css' href='https://www.fragmentoscaos.eu/wp-content/plugins/post-views-counter/css/frontend.css?ver=1.8.3' media='all' />
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#3858e9;--wp-admin-theme-color--rgb:56,88,233;--wp-admin-theme-color-darker-10:#2145e6;--wp-admin-theme-color-darker-10--rgb:33.0384615385,68.7307692308,230.4615384615;--wp-admin-theme-color-darker-20:#183ad6;--wp-admin-theme-color-darker-20--rgb:23.6923076923,58.1538461538,214.3076923077;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}body.admin-color-fresh{--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){body.admin-color-fresh{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}:root .has-inline-color,:root .has-link-color a,:root .has-text-color{-webkit-text-fill-color:currentColor}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;overflow-wrap:normal!important;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}@supports (not (-webkit-backdrop-filter:blur(1px))) and (not (-moz-appearance:none)){mtd[columnalign=right]{text-align:-webkit-right}mtd[columnalign=left]{text-align:-webkit-left}menclose[notation~=top]{border-top:.065em solid;padding-top:.1em}menclose[notation~=bottom]{border-bottom:.065em solid;padding-bottom:.1em}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="wp-block-archives-inline-css">
+.wp-block-archives{box-sizing:border-box}.wp-block-archives-dropdown label{display:block}
+/*# sourceURL=https://www.fragmentoscaos.eu/wp-includes/blocks/archives/style.min.css */
+</style>
+<style id="wp-block-categories-inline-css">
+.wp-block-categories{box-sizing:border-box}.wp-block-categories.alignleft{margin-right:2em}.wp-block-categories.alignright{margin-left:2em}.wp-block-categories.wp-block-categories-dropdown.aligncenter{text-align:center}:where(.wp-block-categories__label:not(.screen-reader-text)){display:block;width:100%}
+/*# sourceURL=https://www.fragmentoscaos.eu/wp-includes/blocks/categories/style.min.css */
+</style>
+<style id="wp-block-heading-inline-css">
+h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-background,h3:where(.wp-block-heading).has-background,h4:where(.wp-block-heading).has-background,h5:where(.wp-block-heading).has-background,h6:where(.wp-block-heading).has-background{padding:var(--wp--style--block-background-padding,1.25em 2.375em)}h1.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h1.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h2.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h2.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h3.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h3.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h4.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h4.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h5.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h5.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h6.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h6.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]){rotate:180deg}
+/*# sourceURL=https://www.fragmentoscaos.eu/wp-includes/blocks/heading/style.min.css */
+</style>
+<style id="wp-block-latest-comments-inline-css">
+:where(.wp-block-latest-comments){padding-left:0}ol.wp-block-latest-comments{box-sizing:border-box;margin-left:0}:where(.wp-block-latest-comments:not([style*=line-height] .wp-block-latest-comments__comment)){line-height:1.1}:where(.wp-block-latest-comments:not([style*=line-height] .wp-block-latest-comments__comment-excerpt p)){line-height:1.8}.has-dates :where(.wp-block-latest-comments:not([style*=line-height])),.has-excerpts :where(.wp-block-latest-comments:not([style*=line-height])){line-height:1.5}.wp-block-latest-comments__comment{list-style:none;margin-bottom:1em}.has-avatars .wp-block-latest-comments__comment{list-style:none;min-height:2.25em}.has-avatars .wp-block-latest-comments__comment .wp-block-latest-comments__comment-excerpt,.has-avatars .wp-block-latest-comments__comment .wp-block-latest-comments__comment-meta{margin-left:3.25em}.wp-block-latest-comments__comment-excerpt p{font-size:.875em;margin:.36em 0 1.4em}.wp-block-latest-comments__comment-date{display:block;font-size:.75em}.wp-block-latest-comments .avatar,.wp-block-latest-comments__comment-avatar{border-radius:1.5em;display:block;float:left;height:2.5em;margin-right:.75em;width:2.5em}.wp-block-latest-comments[class*=-font-size] a,.wp-block-latest-comments[style*=font-size] a{font-size:inherit}
+/*# sourceURL=https://www.fragmentoscaos.eu/wp-includes/blocks/latest-comments/style.min.css */
+</style>
+<style id="wp-block-latest-posts-inline-css">
+.wp-block-latest-posts{box-sizing:border-box}.wp-block-latest-posts.alignleft{margin-right:2em}.wp-block-latest-posts.alignright{margin-left:2em}.wp-block-latest-posts.wp-block-latest-posts__list{list-style:none}.wp-block-latest-posts.wp-block-latest-posts__list li{clear:both;overflow-wrap:break-word}.wp-block-latest-posts.is-grid:not(.is-layout-grid){display:flex;flex-wrap:wrap}.wp-block-latest-posts.is-grid:not(.is-layout-grid) li{margin:0 1.25em 1.25em 0;width:100%}@media (min-width:600px){.wp-block-latest-posts.columns-2:not(.is-layout-grid) li{width:calc(50% - .625em)}.wp-block-latest-posts.columns-2:not(.is-layout-grid) li:nth-child(2n){margin-right:0}.wp-block-latest-posts.columns-3:not(.is-layout-grid) li{width:calc(33.33333% - .83333em)}.wp-block-latest-posts.columns-3:not(.is-layout-grid) li:nth-child(3n){margin-right:0}.wp-block-latest-posts.columns-4:not(.is-layout-grid) li{width:calc(25% - .9375em)}.wp-block-latest-posts.columns-4:not(.is-layout-grid) li:nth-child(4n){margin-right:0}.wp-block-latest-posts.columns-5:not(.is-layout-grid) li{width:calc(20% - 1em)}.wp-block-latest-posts.columns-5:not(.is-layout-grid) li:nth-child(5n){margin-right:0}.wp-block-latest-posts.columns-6:not(.is-layout-grid) li{width:calc(16.66667% - 1.04167em)}.wp-block-latest-posts.columns-6:not(.is-layout-grid) li:nth-child(6n){margin-right:0}}@media (max-width:600px){.wp-block-latest-posts-is-layout-grid[class*=columns-]:not(.has-native-responsive-grid){grid-template-columns:1fr}}:root :where(.wp-block-latest-posts.is-grid){padding:0}:root :where(.wp-block-latest-posts.wp-block-latest-posts__list){padding-left:0}.wp-block-latest-posts__post-author,.wp-block-latest-posts__post-date{display:block;font-size:.8125em}.wp-block-latest-posts__post-excerpt,.wp-block-latest-posts__post-full-content{margin-bottom:1em;margin-top:.5em}.wp-block-latest-posts__featured-image a{display:inline-block}.wp-block-latest-posts__featured-image img{height:auto;max-width:100%;width:auto}.wp-block-latest-posts__featured-image.alignleft{float:left;margin-right:1em}.wp-block-latest-posts__featured-image.alignright{float:right;margin-left:1em}.wp-block-latest-posts__featured-image.aligncenter{margin-bottom:1em;text-align:center}
+/*# sourceURL=https://www.fragmentoscaos.eu/wp-includes/blocks/latest-posts/style.min.css */
+</style>
+<style id="wp-block-search-inline-css">
+.wp-block-search__button{margin-left:10px;word-break:normal}.wp-block-search__button.has-icon{line-height:0}.wp-block-search__button svg{fill:currentColor;height:1.25em;min-height:24px;min-width:24px;vertical-align:text-bottom;width:1.25em}:where(.wp-block-search__button){border:1px solid #ccc;padding:6px 10px}.wp-block-search__inside-wrapper{display:flex;flex:auto;flex-wrap:nowrap;max-width:100%}:where(.wp-block-search__label){width:100%}.wp-block-search.wp-block-search__button-only .wp-block-search__button{box-sizing:border-box;display:flex;flex-shrink:0;justify-content:center;margin-left:0;max-width:100%}.wp-block-search.wp-block-search__button-only .wp-block-search__inside-wrapper{min-width:0!important;transition-property:width}.wp-block-search.wp-block-search__button-only .wp-block-search__input{flex-basis:100%;transition-duration:.3s}.wp-block-search.wp-block-search__button-only.wp-block-search__searchfield-hidden,.wp-block-search.wp-block-search__button-only.wp-block-search__searchfield-hidden .wp-block-search__inside-wrapper{overflow:hidden}.wp-block-search.wp-block-search__button-only.wp-block-search__searchfield-hidden .wp-block-search__input{border-left-width:0!important;border-right-width:0!important;flex-basis:0;flex-grow:0;margin:0;min-width:0!important;padding-left:0!important;padding-right:0!important;width:0!important}.wp-block-search.wp-block-search__button-only.wp-block-search__searchfield-hidden:focus-within{overflow:visible}.wp-block-search.wp-block-search__button-only.wp-block-search__searchfield-hidden:focus-within .wp-block-search__inside-wrapper{overflow:visible}:where(.wp-block-search__input){appearance:none;border:1px solid #949494;flex-grow:1;font-family:inherit;font-size:inherit;font-style:inherit;font-weight:inherit;letter-spacing:inherit;line-height:inherit;margin-left:0;margin-right:0;min-width:3rem;padding:8px;text-decoration:unset!important;text-transform:inherit}:where(.wp-block-search__button-inside .wp-block-search__inside-wrapper){background-color:#fff;border:1px solid #949494;box-sizing:border-box;padding:4px}:where(.wp-block-search__button-inside .wp-block-search__inside-wrapper) .wp-block-search__input{border:none;border-radius:0;padding:0 4px}:where(.wp-block-search__button-inside .wp-block-search__inside-wrapper) .wp-block-search__input:focus{outline:none}:where(.wp-block-search__button-inside .wp-block-search__inside-wrapper) :where(.wp-block-search__button){padding:4px 8px}.wp-block-search.aligncenter .wp-block-search__inside-wrapper{margin:auto}.wp-block[data-align=right] .wp-block-search.wp-block-search__button-only .wp-block-search__inside-wrapper{float:right}
+/*# sourceURL=https://www.fragmentoscaos.eu/wp-includes/blocks/search/style.min.css */
+</style>
+<style id="wp-block-group-inline-css">
+.wp-block-group{box-sizing:border-box}:where(.wp-block-group.wp-block-group-is-layout-constrained){position:relative}
+/*# sourceURL=https://www.fragmentoscaos.eu/wp-includes/blocks/group/style.min.css */
+</style>
+
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--text-shadow--light: 0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3);--wp--preset--text-shadow--strong: 0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5);--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.wp-site-blocks) > * { margin-block-start: 24px; margin-block-end: 0; }:where(.wp-site-blocks) > :first-child { margin-block-start: 0; }:where(.wp-site-blocks) > :last-child { margin-block-end: 0; }:root { --wp--style--block-gap: 24px; }:root :where(.is-layout-flow) > :first-child{margin-block-start: 0;}:root :where(.is-layout-flow) > :last-child{margin-block-end: 0;}:root :where(.is-layout-flow) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-constrained) > :first-child{margin-block-start: 0;}:root :where(.is-layout-constrained) > :last-child{margin-block-end: 0;}:root :where(.is-layout-constrained) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-flex){gap: 24px;}:root :where(.is-layout-grid){gap: 24px;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-light-text-shadow{text-shadow: var(--wp--preset--text-shadow--light) !important;}.has-strong-text-shadow{text-shadow: var(--wp--preset--text-shadow--strong) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='fc-carousel-css-css' href='https://www.fragmentoscaos.eu/wp-content/plugins/fc-carousel-v4/carousel.css?ver=7.2' media='all' />
+<link rel='stylesheet' id='fc-contact-button-css-css' href='https://www.fragmentoscaos.eu/wp-content/plugins/fc-contact-button-fixed/css/button.css?ver=7.2' media='all' />
+<link rel='stylesheet' id='fccp-style-css' href='https://www.fragmentoscaos.eu/wp-content/plugins/fc-cookie-privacy-plugin/assets/css/fccp.css?ver=1.0.0' media='all' />
+<link rel='stylesheet' id='fc-newsletter-css' href='https://www.fragmentoscaos.eu/wp-content/plugins/fc-newsletter/assets/fc-newsletter.css?ver=1.0.3' media='all' />
+<link rel='stylesheet' id='lumenveritas-popup-css-css' href='https://www.fragmentoscaos.eu/wp-content/plugins/lumen-veritas/css/popup.css?ver=7.2' media='all' />
+<style id="slal-style-inline-css">
+.slal-top#slal-top{position:fixed!important;top:8px!important;left:50%!important;right:auto!important;bottom:auto!important;transform:translateX(-50%)!important;z-index:2147483646!important;box-sizing:border-box;width:max-content!important;max-width:95vw;display:flex!important;visibility:visible!important;opacity:1!important;justify-content:center;align-items:center;padding:0;background:transparent;line-height:1.2}body.admin-bar .slal-top#slal-top{top:40px!important}@media(max-width:782px){body.admin-bar .slal-top#slal-top{top:54px!important}}.slal-top .slal-link{display:inline-flex;align-items:center;gap:7px;padding:5px 12px;color:#176749;background:#fff;border:1px solid #cdded5;border-radius:20px;box-shadow:0 2px 9px #0003;font:600 13px/1.3 system-ui,sans-serif;text-decoration:none;transition:background-color .15s}.slal-top .slal-link:hover{background:#e3f2e9;color:#124e38;text-decoration:none}.slal-top .slal-link:focus-visible{outline:2px solid #176749;outline-offset:3px}.slal-top svg{flex-shrink:0;display:block}
+/*# sourceURL=slal-style-inline-css */
+</style>
+<link rel='stylesheet' id='ashe-style-css' href='https://www.fragmentoscaos.eu/wp-content/themes/ashe/style.css?ver=2.234' media='all' />
+<link rel='stylesheet' id='fontawesome-css' href='https://www.fragmentoscaos.eu/wp-content/themes/ashe/assets/css/fontawesome.min.css?ver=6.5.1' media='all' />
+<link rel='stylesheet' id='fontello-css' href='https://www.fragmentoscaos.eu/wp-content/themes/ashe/assets/css/fontello.css?ver=7.2' media='all' />
+<link rel='stylesheet' id='slick-css' href='https://www.fragmentoscaos.eu/wp-content/themes/ashe/assets/css/slick.css?ver=7.2' media='all' />
+<link rel='stylesheet' id='scrollbar-css' href='https://www.fragmentoscaos.eu/wp-content/themes/ashe/assets/css/perfect-scrollbar.css?ver=7.2' media='all' />
+<link rel='stylesheet' id='ashe-responsive-css' href='https://www.fragmentoscaos.eu/wp-content/themes/ashe/assets/css/responsive.css?ver=1.9.7' media='all' />
+<link rel='stylesheet' id='ashe-playfair-font-css' href='//fonts.googleapis.com/css?family=Playfair+Display%3A400%2C700&#038;ver=1.0.0' media='all' />
+<link rel='stylesheet' id='ashe-opensans-font-css' href='//fonts.googleapis.com/css?family=Open+Sans%3A400italic%2C400%2C600italic%2C600%2C700italic%2C700&#038;ver=1.0.0' media='all' />
+<link rel='stylesheet' id='ashe-kalam-font-css' href='//fonts.googleapis.com/css?family=Kalam&#038;ver=1.0.0' media='all' />
+<link rel='stylesheet' id='ashe-rokkitt-font-css' href='//fonts.googleapis.com/css?family=Rokkitt&#038;ver=1.0.0' media='all' />
+<link rel='stylesheet' id='heateor_sss_frontend_css-css' href='https://www.fragmentoscaos.eu/wp-content/plugins/sassy-social-share/public/css/sassy-social-share-public.css?ver=3.3.79' media='all' />
+<style id="heateor_sss_frontend_css-inline-css">
+.heateor_sss_button_instagram span.heateor_sss_svg,a.heateor_sss_instagram span.heateor_sss_svg{background:radial-gradient(circle at 30% 107%,#fdf497 0,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285aeb 90%)}.heateor_sss_horizontal_sharing .heateor_sss_svg,.heateor_sss_standard_follow_icons_container .heateor_sss_svg{color:#fff;border-width:0px;border-style:solid;border-color:transparent}.heateor_sss_horizontal_sharing .heateorSssTCBackground{color:#666}.heateor_sss_horizontal_sharing span.heateor_sss_svg:hover,.heateor_sss_standard_follow_icons_container span.heateor_sss_svg:hover{border-color:transparent;}.heateor_sss_vertical_sharing span.heateor_sss_svg,.heateor_sss_floating_follow_icons_container span.heateor_sss_svg{color:#fff;border-width:0px;border-style:solid;border-color:transparent;}.heateor_sss_vertical_sharing .heateorSssTCBackground{color:#666;}.heateor_sss_vertical_sharing span.heateor_sss_svg:hover,.heateor_sss_floating_follow_icons_container span.heateor_sss_svg:hover{border-color:transparent;}@media screen and (max-width:783px) {.heateor_sss_vertical_sharing{display:none!important}}
+/*# sourceURL=heateor_sss_frontend_css-inline-css */
+</style>
+<script id="jquery-core-js-extra">
+var avaliacao_ajax_obj = {"ajax_url":"https://www.fragmentoscaos.eu/wp-admin/admin-ajax.php","nonce":"4e5ee27ffd"};
+//# sourceURL=jquery-core-js-extra
+</script>
+<script id="jquery-core-js" src="https://www.fragmentoscaos.eu/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://www.fragmentoscaos.eu/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0"></script>
+<script id="fc-carousel-js-js" src="https://www.fragmentoscaos.eu/wp-content/plugins/fc-carousel-v4/carousel.js?ver=7.2"></script>
+<link rel="https://api.w.org/" href="https://www.fragmentoscaos.eu/wp-json/" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.fragmentoscaos.eu/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.2" />
+<link rel="hub" href="https://pubsubhubbub.appspot.com/publish" />
+<link rel="self" href="https://www.fragmentoscaos.eu/feed/" />
+<style id="ashe_dynamic_css">body {background-color: #ffffff;}#top-bar {background-color: #ffffff;}#top-bar a {color: #000000;}#top-bar a:hover,#top-bar li.current-menu-item > a,#top-bar li.current-menu-ancestor > a,#top-bar .sub-menu li.current-menu-item > a,#top-bar .sub-menu li.current-menu-ancestor> a {color: #ca9b52;}#top-menu .sub-menu,#top-menu .sub-menu a {background-color: #ffffff;border-color: rgba(0,0,0, 0.05);}@media screen and ( max-width: 979px ) {.top-bar-socials {float: none !important;}.top-bar-socials a {line-height: 40px !important;}}.header-logo a,.site-description {color: #111;}.entry-header {background-color: #ffffff;}#main-nav {background-color: #ffffff;box-shadow: 0px 1px 5px rgba(0,0,0, 0.1);}#featured-links h6 {background-color: rgba(255,255,255, 0.85);color: #000000;}#main-nav a,#main-nav i,#main-nav #s {color: #000000;}.main-nav-sidebar span,.sidebar-alt-close-btn span {background-color: #000000;}#main-nav a:hover,#main-nav i:hover,#main-nav li.current-menu-item > a,#main-nav li.current-menu-ancestor > a,#main-nav .sub-menu li.current-menu-item > a,#main-nav .sub-menu li.current-menu-ancestor> a {color: #ca9b52;}.main-nav-sidebar:hover span {background-color: #ca9b52;}#main-menu .sub-menu,#main-menu .sub-menu a {background-color: #ffffff;border-color: rgba(0,0,0, 0.05);}#main-nav #s {background-color: #ffffff;}#main-nav #s::-webkit-input-placeholder { /* Chrome/Opera/Safari */color: rgba(0,0,0, 0.7);}#main-nav #s::-moz-placeholder { /* Firefox 19+ */color: rgba(0,0,0, 0.7);}#main-nav #s:-ms-input-placeholder { /* IE 10+ */color: rgba(0,0,0, 0.7);}#main-nav #s:-moz-placeholder { /* Firefox 18- */color: rgba(0,0,0, 0.7);}/* Background */.sidebar-alt,#featured-links,.main-content,.featured-slider-area,.page-content select,.page-content input,.page-content textarea {background-color: #ffffff;}/* Text */.page-content,.page-content select,.page-content input,.page-content textarea,.page-content .post-author a,.page-content .ashe-widget a,.page-content .comment-author {color: #464646;}/* Title */.page-content h1,.page-content h2,.page-content h3,.page-content h4,.page-content h5,.page-content h6,.page-content .post-title a,.page-content .author-description h4 a,.page-content .related-posts h4 a,.page-content .blog-pagination .previous-page a,.page-content .blog-pagination .next-page a,blockquote,.page-content .post-share a {color: #030303;}.page-content .post-title a:hover {color: rgba(3,3,3, 0.75);}/* Meta */.page-content .post-date,.page-content .post-comments,.page-content .post-author,.page-content [data-layout*="list"] .post-author a,.page-content .related-post-date,.page-content .comment-meta a,.page-content .author-share a,.page-content .post-tags a,.page-content .tagcloud a,.widget_categories li,.widget_archive li,.ahse-subscribe-box p,.rpwwt-post-author,.rpwwt-post-categories,.rpwwt-post-date,.rpwwt-post-comments-number {color: #a1a1a1;}.page-content input::-webkit-input-placeholder { /* Chrome/Opera/Safari */color: #a1a1a1;}.page-content input::-moz-placeholder { /* Firefox 19+ */color: #a1a1a1;}.page-content input:-ms-input-placeholder { /* IE 10+ */color: #a1a1a1;}.page-content input:-moz-placeholder { /* Firefox 18- */color: #a1a1a1;}/* Accent */a,.post-categories,.page-content .ashe-widget.widget_text a {color: #ca9b52;}/* Disable TMP.page-content .elementor a,.page-content .elementor a:hover {color: inherit;}*/.ps-container > .ps-scrollbar-y-rail > .ps-scrollbar-y {background: #ca9b52;}a:not(.header-logo-a):hover {color: rgba(202,155,82, 0.8);}blockquote {border-color: #ca9b52;}/* Selection */::-moz-selection {color: #ffffff;background: #ca9b52;}::selection {color: #ffffff;background: #ca9b52;}/* Border */.page-content .post-footer,[data-layout*="list"] .blog-grid > li,.page-content .author-description,.page-content .related-posts,.page-content .entry-comments,.page-content .ashe-widget li,.page-content #wp-calendar,.page-content #wp-calendar caption,.page-content #wp-calendar tbody td,.page-content .widget_nav_menu li a,.page-content .tagcloud a,.page-content select,.page-content input,.page-content textarea,.widget-title h2:before,.widget-title h2:after,.post-tags a,.gallery-caption,.wp-caption-text,table tr,table th,table td,pre,.category-description {border-color: #e8e8e8;}hr {background-color: #e8e8e8;}/* Buttons */.widget_search i,.widget_search #searchsubmit,.wp-block-search button,.single-navigation i,.page-content .submit,.page-content .blog-pagination.numeric a,.page-content .blog-pagination.load-more a,.page-content .ashe-subscribe-box input[type="submit"],.page-content .widget_wysija input[type="submit"],.page-content .post-password-form input[type="submit"],.page-content .wpcf7 [type="submit"] {color: #ffffff;background-color: #333333;}.single-navigation i:hover,.page-content .submit:hover,.ashe-boxed-style .page-content .submit:hover,.page-content .blog-pagination.numeric a:hover,.ashe-boxed-style .page-content .blog-pagination.numeric a:hover,.page-content .blog-pagination.numeric span,.page-content .blog-pagination.load-more a:hover,.page-content .ashe-subscribe-box input[type="submit"]:hover,.page-content .widget_wysija input[type="submit"]:hover,.page-content .post-password-form input[type="submit"]:hover,.page-content .wpcf7 [type="submit"]:hover {color: #ffffff;background-color: #ca9b52;}/* Image Overlay */.image-overlay,#infscr-loading,.page-content h4.image-overlay {color: #ffffff;background-color: rgba(73,73,73, 0.3);}.image-overlay a,.post-slider .prev-arrow,.post-slider .next-arrow,.page-content .image-overlay a,#featured-slider .slick-arrow,#featured-slider .slider-dots {color: #ffffff;}.slide-caption {background: rgba(255,255,255, 0.95);}#featured-slider .slick-active {background: #ffffff;}#page-footer,#page-footer select,#page-footer input,#page-footer textarea {background-color: #f6f6f6;color: #333333;}#page-footer,#page-footer a,#page-footer select,#page-footer input,#page-footer textarea {color: #333333;}#page-footer #s::-webkit-input-placeholder { /* Chrome/Opera/Safari */color: #333333;}#page-footer #s::-moz-placeholder { /* Firefox 19+ */color: #333333;}#page-footer #s:-ms-input-placeholder { /* IE 10+ */color: #333333;}#page-footer #s:-moz-placeholder { /* Firefox 18- */color: #333333;}/* Title */#page-footer h1,#page-footer h2,#page-footer h3,#page-footer h4,#page-footer h5,#page-footer h6 {color: #111111;}#page-footer a:hover {color: #ca9b52;}/* Border */#page-footer a,#page-footer .ashe-widget li,#page-footer #wp-calendar,#page-footer #wp-calendar caption,#page-footer #wp-calendar tbody td,#page-footer .widget_nav_menu li a,#page-footer select,#page-footer input,#page-footer textarea,#page-footer .widget-title h2:before,#page-footer .widget-title h2:after,.footer-widgets {border-color: #e0dbdb;}#page-footer hr {background-color: #e0dbdb;}.ashe-preloader-wrap {background-color: #ffffff;}@media screen and ( max-width: 768px ) {#featured-links {display: none;}}@media screen and ( max-width: 640px ) {.related-posts {display: none;}}.header-logo a {font-family: 'Rokkitt';}#top-menu li a {font-family: 'Kalam';}#main-menu li a {font-family: 'Kalam';}#mobile-menu li,.mobile-menu-btn a {font-family: 'Kalam';}#top-menu li a,#main-menu li a,#mobile-menu li,.mobile-menu-btn a {text-transform: uppercase;}.boxed-wrapper {max-width: 1160px;}.sidebar-alt {max-width: 340px;left: -340px; padding: 85px 35px 0px;}.sidebar-left,.sidebar-right {width: 307px;}.main-container {width: calc(100% - 307px);width: -webkit-calc(100% - 307px);}#top-bar > div,#main-nav > div,#featured-links,.main-content,.page-footer-inner,.featured-slider-area.boxed-wrapper {padding-left: 40px;padding-right: 40px;}#top-menu {float: left;}.top-bar-socials {float: right;}.entry-header {height: 500px;background-image:url(https://www.fragmentoscaos.eu/wp-content/themes/ashe/assets/images/ashe_bg.jpg);background-size: cover;}.entry-header {background-position: center center;}.logo-img {max-width: 500px;}.mini-logo a {max-width: 70px;}#main-nav {text-align: center;}.main-nav-sidebar {position: absolute;top: 0px;left: 40px;z-index: 1;}.main-nav-icons {position: absolute;top: 0px;right: 40px;z-index: 2;}.mini-logo {position: absolute;left: auto;top: 0;}.main-nav-sidebar ~ .mini-logo {margin-left: 30px;}#featured-links .featured-link {margin-right: 20px;}#featured-links .featured-link:last-of-type {margin-right: 0;}#featured-links .featured-link {width: calc( (100% - -20px) / 0 - 1px);width: -webkit-calc( (100% - -20px) / 0- 1px);}.featured-link:nth-child(1) .cv-inner {display: none;}.featured-link:nth-child(2) .cv-inner {display: none;}.featured-link:nth-child(3) .cv-inner {display: none;}.blog-grid > li {width: 100%;margin-bottom: 30px;}.sidebar-right {padding-left: 37px;}.footer-widgets > .ashe-widget {width: 30%;margin-right: 5%;}.footer-widgets > .ashe-widget:nth-child(3n+3) {margin-right: 0;}.footer-widgets > .ashe-widget:nth-child(3n+4) {clear: both;}.copyright-info {float: right;}.footer-socials {float: left;}.woocommerce div.product .stock,.woocommerce div.product p.price,.woocommerce div.product span.price,.woocommerce ul.products li.product .price,.woocommerce-Reviews .woocommerce-review__author,.woocommerce form .form-row .required,.woocommerce form .form-row.woocommerce-invalid label,.woocommerce .page-content div.product .woocommerce-tabs ul.tabs li a {color: #464646;}.woocommerce a.remove:hover {color: #464646 !important;}.woocommerce a.remove,.woocommerce .product_meta,.page-content .woocommerce-breadcrumb,.page-content .woocommerce-review-link,.page-content .woocommerce-breadcrumb a,.page-content .woocommerce-MyAccount-navigation-link a,.woocommerce .woocommerce-info:before,.woocommerce .page-content .woocommerce-result-count,.woocommerce-page .page-content .woocommerce-result-count,.woocommerce-Reviews .woocommerce-review__published-date,.woocommerce .product_list_widget .quantity,.woocommerce .widget_products .amount,.woocommerce .widget_price_filter .price_slider_amount,.woocommerce .widget_recently_viewed_products .amount,.woocommerce .widget_top_rated_products .amount,.woocommerce .widget_recent_reviews .reviewer {color: #a1a1a1;}.woocommerce a.remove {color: #a1a1a1 !important;}p.demo_store,.woocommerce-store-notice,.woocommerce span.onsale { background-color: #ca9b52;}.woocommerce .star-rating::before,.woocommerce .star-rating span::before,.woocommerce .page-content ul.products li.product .button,.page-content .woocommerce ul.products li.product .button,.page-content .woocommerce-MyAccount-navigation-link.is-active a,.page-content .woocommerce-MyAccount-navigation-link a:hover { color: #ca9b52;}.woocommerce form.login,.woocommerce form.register,.woocommerce-account fieldset,.woocommerce form.checkout_coupon,.woocommerce .woocommerce-info,.woocommerce .woocommerce-error,.woocommerce .woocommerce-message,.woocommerce .widget_shopping_cart .total,.woocommerce.widget_shopping_cart .total,.woocommerce-Reviews .comment_container,.woocommerce-cart #payment ul.payment_methods,#add_payment_method #payment ul.payment_methods,.woocommerce-checkout #payment ul.payment_methods,.woocommerce div.product .woocommerce-tabs ul.tabs::before,.woocommerce div.product .woocommerce-tabs ul.tabs::after,.woocommerce div.product .woocommerce-tabs ul.tabs li,.woocommerce .woocommerce-MyAccount-navigation-link,.select2-container--default .select2-selection--single {border-color: #e8e8e8;}.woocommerce-cart #payment,#add_payment_method #payment,.woocommerce-checkout #payment,.woocommerce .woocommerce-info,.woocommerce .woocommerce-error,.woocommerce .woocommerce-message,.woocommerce div.product .woocommerce-tabs ul.tabs li {background-color: rgba(232,232,232, 0.3);}.woocommerce-cart #payment div.payment_box::before,#add_payment_method #payment div.payment_box::before,.woocommerce-checkout #payment div.payment_box::before {border-color: rgba(232,232,232, 0.5);}.woocommerce-cart #payment div.payment_box,#add_payment_method #payment div.payment_box,.woocommerce-checkout #payment div.payment_box {background-color: rgba(232,232,232, 0.5);}.page-content .woocommerce input.button,.page-content .woocommerce a.button,.page-content .woocommerce a.button.alt,.page-content .woocommerce button.button.alt,.page-content .woocommerce input.button.alt,.page-content .woocommerce #respond input#submit.alt,.woocommerce .page-content .widget_product_search input[type="submit"],.woocommerce .page-content .woocommerce-message .button,.woocommerce .page-content a.button.alt,.woocommerce .page-content button.button.alt,.woocommerce .page-content #respond input#submit,.woocommerce .page-content .widget_price_filter .button,.woocommerce .page-content .woocommerce-message .button,.woocommerce-page .page-content .woocommerce-message .button,.woocommerce .page-content nav.woocommerce-pagination ul li a,.woocommerce .page-content nav.woocommerce-pagination ul li span {color: #ffffff;background-color: #333333;}.page-content .woocommerce input.button:hover,.page-content .woocommerce a.button:hover,.page-content .woocommerce a.button.alt:hover,.ashe-boxed-style .page-content .woocommerce a.button.alt:hover,.page-content .woocommerce button.button.alt:hover,.page-content .woocommerce input.button.alt:hover,.page-content .woocommerce #respond input#submit.alt:hover,.woocommerce .page-content .woocommerce-message .button:hover,.woocommerce .page-content a.button.alt:hover,.woocommerce .page-content button.button.alt:hover,.ashe-boxed-style.woocommerce .page-content button.button.alt:hover,.ashe-boxed-style.woocommerce .page-content #respond input#submit:hover,.woocommerce .page-content #respond input#submit:hover,.woocommerce .page-content .widget_price_filter .button:hover,.woocommerce .page-content .woocommerce-message .button:hover,.woocommerce-page .page-content .woocommerce-message .button:hover,.woocommerce .page-content nav.woocommerce-pagination ul li a:hover,.woocommerce .page-content nav.woocommerce-pagination ul li span.current {color: #ffffff;background-color: #ca9b52;}.woocommerce .page-content nav.woocommerce-pagination ul li a.prev,.woocommerce .page-content nav.woocommerce-pagination ul li a.next {color: #333333;}.woocommerce .page-content nav.woocommerce-pagination ul li a.prev:hover,.woocommerce .page-content nav.woocommerce-pagination ul li a.next:hover {color: #ca9b52;}.woocommerce .page-content nav.woocommerce-pagination ul li a.prev:after,.woocommerce .page-content nav.woocommerce-pagination ul li a.next:after {color: #ffffff;}.woocommerce .page-content nav.woocommerce-pagination ul li a.prev:hover:after,.woocommerce .page-content nav.woocommerce-pagination ul li a.next:hover:after {color: #ffffff;}.cssload-cube{background-color:#333333;width:9px;height:9px;position:absolute;margin:auto;animation:cssload-cubemove 2s infinite ease-in-out;-o-animation:cssload-cubemove 2s infinite ease-in-out;-ms-animation:cssload-cubemove 2s infinite ease-in-out;-webkit-animation:cssload-cubemove 2s infinite ease-in-out;-moz-animation:cssload-cubemove 2s infinite ease-in-out}.cssload-cube1{left:13px;top:0;animation-delay:.1s;-o-animation-delay:.1s;-ms-animation-delay:.1s;-webkit-animation-delay:.1s;-moz-animation-delay:.1s}.cssload-cube2{left:25px;top:0;animation-delay:.2s;-o-animation-delay:.2s;-ms-animation-delay:.2s;-webkit-animation-delay:.2s;-moz-animation-delay:.2s}.cssload-cube3{left:38px;top:0;animation-delay:.3s;-o-animation-delay:.3s;-ms-animation-delay:.3s;-webkit-animation-delay:.3s;-moz-animation-delay:.3s}.cssload-cube4{left:0;top:13px;animation-delay:.1s;-o-animation-delay:.1s;-ms-animation-delay:.1s;-webkit-animation-delay:.1s;-moz-animation-delay:.1s}.cssload-cube5{left:13px;top:13px;animation-delay:.2s;-o-animation-delay:.2s;-ms-animation-delay:.2s;-webkit-animation-delay:.2s;-moz-animation-delay:.2s}.cssload-cube6{left:25px;top:13px;animation-delay:.3s;-o-animation-delay:.3s;-ms-animation-delay:.3s;-webkit-animation-delay:.3s;-moz-animation-delay:.3s}.cssload-cube7{left:38px;top:13px;animation-delay:.4s;-o-animation-delay:.4s;-ms-animation-delay:.4s;-webkit-animation-delay:.4s;-moz-animation-delay:.4s}.cssload-cube8{left:0;top:25px;animation-delay:.2s;-o-animation-delay:.2s;-ms-animation-delay:.2s;-webkit-animation-delay:.2s;-moz-animation-delay:.2s}.cssload-cube9{left:13px;top:25px;animation-delay:.3s;-o-animation-delay:.3s;-ms-animation-delay:.3s;-webkit-animation-delay:.3s;-moz-animation-delay:.3s}.cssload-cube10{left:25px;top:25px;animation-delay:.4s;-o-animation-delay:.4s;-ms-animation-delay:.4s;-webkit-animation-delay:.4s;-moz-animation-delay:.4s}.cssload-cube11{left:38px;top:25px;animation-delay:.5s;-o-animation-delay:.5s;-ms-animation-delay:.5s;-webkit-animation-delay:.5s;-moz-animation-delay:.5s}.cssload-cube12{left:0;top:38px;animation-delay:.3s;-o-animation-delay:.3s;-ms-animation-delay:.3s;-webkit-animation-delay:.3s;-moz-animation-delay:.3s}.cssload-cube13{left:13px;top:38px;animation-delay:.4s;-o-animation-delay:.4s;-ms-animation-delay:.4s;-webkit-animation-delay:.4s;-moz-animation-delay:.4s}.cssload-cube14{left:25px;top:38px;animation-delay:.5s;-o-animation-delay:.5s;-ms-animation-delay:.5s;-webkit-animation-delay:.5s;-moz-animation-delay:.5s}.cssload-cube15{left:38px;top:38px;animation-delay:.6s;-o-animation-delay:.6s;-ms-animation-delay:.6s;-webkit-animation-delay:.6s;-moz-animation-delay:.6s}.cssload-spinner{margin:auto;width:49px;height:49px;position:relative}@keyframes cssload-cubemove{35%{transform:scale(0.005)}50%{transform:scale(1.7)}65%{transform:scale(0.005)}}@-o-keyframes cssload-cubemove{35%{-o-transform:scale(0.005)}50%{-o-transform:scale(1.7)}65%{-o-transform:scale(0.005)}}@-ms-keyframes cssload-cubemove{35%{-ms-transform:scale(0.005)}50%{-ms-transform:scale(1.7)}65%{-ms-transform:scale(0.005)}}@-webkit-keyframes cssload-cubemove{35%{-webkit-transform:scale(0.005)}50%{-webkit-transform:scale(1.7)}65%{-webkit-transform:scale(0.005)}}@-moz-keyframes cssload-cubemove{35%{-moz-transform:scale(0.005)}50%{-moz-transform:scale(1.7)}65%{-moz-transform:scale(0.005)}}</style><style id="ashe_theme_styles"></style><link rel="icon" href="https://www.fragmentoscaos.eu/wp-content/uploads/2025/02/cropped-fragmentoCaos-32x32.webp" sizes="32x32" />
+<link rel="icon" href="https://www.fragmentoscaos.eu/wp-content/uploads/2025/02/cropped-fragmentoCaos-192x192.webp" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://www.fragmentoscaos.eu/wp-content/uploads/2025/02/cropped-fragmentoCaos-180x180.webp" />
+<meta name="msapplication-TileImage" content="https://www.fragmentoscaos.eu/wp-content/uploads/2025/02/cropped-fragmentoCaos-270x270.webp" />
+</head>
+
+<body class="home blog wp-embed-responsive wp-theme-ashe">
+	<div id="slal-top" class="slal-top"><a class="slal-link" href="https://www.softelabs.pt/apps/" target="_blank" rel="noopener noreferrer" aria-label="Loja de Apps SofteLabs (abre numa nova janela)"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16l1 14H3L4 7Z"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></svg><span>Loja de Apps</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M13 5h6v6M19 5l-9 9M19 13v6H5V5h6"/></svg></a></div>
+	<!-- Preloader -->
+	
+<div class="ashe-preloader-wrap">
+
+	<div class="cssload-spinner">
+		<div class="cssload-cube cssload-cube0"></div>
+		<div class="cssload-cube cssload-cube1"></div>
+		<div class="cssload-cube cssload-cube2"></div>
+		<div class="cssload-cube cssload-cube3"></div>
+		<div class="cssload-cube cssload-cube4"></div>
+		<div class="cssload-cube cssload-cube5"></div>
+		<div class="cssload-cube cssload-cube6"></div>
+		<div class="cssload-cube cssload-cube7"></div>
+		<div class="cssload-cube cssload-cube8"></div>
+		<div class="cssload-cube cssload-cube9"></div>
+		<div class="cssload-cube cssload-cube10"></div>
+		<div class="cssload-cube cssload-cube11"></div>
+		<div class="cssload-cube cssload-cube12"></div>
+		<div class="cssload-cube cssload-cube13"></div>
+		<div class="cssload-cube cssload-cube14"></div>
+		<div class="cssload-cube cssload-cube15"></div>
+	</div>
+
+</div><!-- .ashe-preloader-wrap -->
+
+
+	<!-- Page Wrapper -->
+	<div id="page-wrap">
+
+		<!-- Boxed Wrapper -->
+		<div id="page-header" >
+
+		
+<div id="top-bar" class="clear-fix">
+	<div class="boxed-wrapper">
+		
+		
+		<div class="top-bar-socials">
+
+			
+			<a href="https://www.linkedin.com/in/fasgoncalves" target="_blank">
+				<i class="fa-brands fa-linkedin-in"></i>
+			</a>
+			
+							<a href="https://x.com/fasgoncalves" target="_blank">
+					<i class="fa-brands fa-twitter"></i>
+				</a>
+			
+							<a href="https://www.facebook.com/francis.goncalves" target="_blank">
+					<i class="fa-brands fa-facebook-f"></i>
+				</a>
+			
+			
+		</div>
+
+	
+	</div>
+</div><!-- #top-bar -->
+
+
+	<div class="entry-header">
+		<div class="cv-outer">
+		<div class="cv-inner">
+			<div class="header-logo">
+				
+									
+										<h1>
+						<a href="https://www.fragmentoscaos.eu/" class="header-logo-a">Fragmentos do Caos</a>
+					</h1>
+					
+								
+				<p class="site-description">francis.goncalves@gmail.com</p>
+				
+			</div>
+		</div>
+		</div>
+	</div>
+
+
+<div id="main-nav" class="clear-fix">
+
+	<div class="boxed-wrapper">	
+		
+		<!-- Alt Sidebar Icon -->
+				<div class="main-nav-sidebar">
+			<div>
+				<span></span>
+				<span></span>
+				<span></span>
+			</div>
+		</div>
+		
+		<!-- Mini Logo -->
+		
+		<!-- Icons -->
+		<div class="main-nav-icons">
+							<div class="dark-mode-switcher">
+					<i class="fa-regular fa-moon" aria-hidden="true"></i>
+
+									</div>
+			
+						<div class="main-nav-search">
+				<i class="fa-solid fa-magnifying-glass"></i>
+				<i class="fa-solid fa-xmark"></i>
+				<form role="search" method="get" id="searchform" class="clear-fix" action="https://www.fragmentoscaos.eu/"><input type="search" name="s" id="s" placeholder="Pesquisar..." data-placeholder="Digite e carregue em Enter..." value="" /><i class="fa-solid fa-magnifying-glass"></i><input type="submit" id="searchsubmit" value="st" /></form>			</div>
+					</div>
+
+		<nav class="main-menu-container"><ul id="main-menu" class=""><li id="menu-item-270820262224" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-270820262224"><a href="https://www.fragmentoscaos.eu/porque-nasceu-o-fragmentos-do-caos/">Porque Nasceu o Fragmentos do Caos</a></li>
+<li id="menu-item-270820262252" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-270820262252"><a href="https://www.fragmentoscaos.eu/o-blog-de-fragmentos-do-caos/">O Blogue de Fragmentos do Caos</a></li>
+<li id="menu-item-270820262253" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-270820262253"><a href="https://www.fragmentoscaos.eu/sobre-francisco-goncalves/">Sobre Francisco Gonçalves</a></li>
+</ul></nav>
+		<!-- Mobile Menu Button -->
+		<span class="mobile-menu-btn">
+			<i class="fa-solid fa-chevron-down"></i>		</span>
+
+		<nav class="mobile-menu-container"><ul id="mobile-menu" class=""><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-270820262224"><a href="https://www.fragmentoscaos.eu/porque-nasceu-o-fragmentos-do-caos/">Porque Nasceu o Fragmentos do Caos</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-270820262252"><a href="https://www.fragmentoscaos.eu/o-blog-de-fragmentos-do-caos/">O Blogue de Fragmentos do Caos</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-270820262253"><a href="https://www.fragmentoscaos.eu/sobre-francisco-goncalves/">Sobre Francisco Gonçalves</a></li>
+ </ul></nav>
+	</div>
+
+</div><!-- #main-nav -->
+
+		</div><!-- .boxed-wrapper -->
+
+		<!-- Page Content -->
+		<div class="page-content">
+
+			
+			
+<div class="sidebar-alt-wrap">
+	<div class="sidebar-alt-close image-overlay"></div>
+	<aside class="sidebar-alt">
+
+		<div class="sidebar-alt-close-btn">
+			<span></span>
+			<span></span>
+		</div>
+
+		<div class="ashe-widget widget_post_views_counter_list_widget" id="post_views_counter_list_widget-2"><div class="widget-title"><h2>Most Viewed Posts</h2></div><ul><li><a class="post-title" href="https://www.fragmentoscaos.eu/2025/08/02/20-anos-de-corrupcao-em-portugal-relatorio-integral/">20 Anos de Corrupção em Portugal: Relatório integral</a> <span class="count">(3.131)</span></li><li><a class="post-title" href="https://www.fragmentoscaos.eu/2025/12/26/phds-from-paper-to-prototype-and-china-shifting-gears/">PhDs: from paper to prototype — and China shifting gears</a> <span class="count">(2.787)</span></li><li><a class="post-title" href="https://www.fragmentoscaos.eu/2025/08/11/portugal-o-estado-no-seu-ponto-de-ebulicao/">Portugal: o Estado no seu ponto de ebulição</a> <span class="count">(2.322)</span></li><li><a class="post-title" href="https://www.fragmentoscaos.eu/2025/08/03/%f0%9f%93%9c-we-dreamt-of-citizens-we-woke-up-to-herds/">📜 “We Dreamt of Citizens, We Woke Up to Herds”</a> <span class="count">(2.152)</span></li><li><a class="post-title" href="https://www.fragmentoscaos.eu/2025/03/17/jose-socrates-e-a-falencia-do-regime-um-simbolo-de-corrupcao-e-impunidade-em-portugal/">José Sócrates e a Falência do Regime: Um Símbolo de Corrupção e Impunidade em Portugal</a> <span class="count">(1.887)</span></li></ul></div>		
+	</aside>
+</div>
+<!-- Wrap Slider Area -->
+<div class="featured-slider-area boxed-wrapper">
+
+<!-- Featured Slider -->
+<div id="featured-slider" class="boxed-wrapper" data-slick="{&quot;slidesToShow&quot;:1, &quot;fade&quot;:true, &quot;dots&quot;:true}">
+	
+	
+	<div class="slider-item">
+
+		<div class="slider-item-bg" style="background-image:url(https://www.fragmentoscaos.eu/wp-content/uploads/2026/05/file_000000004a3472438b69fe4da5db757a.png);"></div>
+
+		<div class="cv-container image-overlay">
+			<div class="cv-outer">
+				<div class="cv-inner">
+					<div class="slider-info">
+
+								
+
+												<div class="slider-categories">
+							<a href="https://www.fragmentoscaos.eu/category/sem-categoria/" rel="category tag">Democracia e Sociedade</a>						</div> 
+												
+						<h2 class="slider-title"> 
+							<a href="https://www.fragmentoscaos.eu/2026/05/21/o-julgamento-de-um-regime-portugal-entre-abril-a-pobreza-e-a-democracia-capturada/">O Julgamento de um Regime: Portugal entre Abril, a Pobreza e a Democracia Capturada</a>	
+						</h2>
+						
+						<div class="slider-content"><p>BOX DE FACTOS Portugal viveu, desde 1974, uma democracia formalmente plural, mas dominada em larga medida por dois partidos centrais da governação: PS e PSD. Segundo dados recentes do INE,&hellip;</p></div>
+						
+						<div class="slider-read-more">
+							<a href="https://www.fragmentoscaos.eu/2026/05/21/o-julgamento-de-um-regime-portugal-entre-abril-a-pobreza-e-a-democracia-capturada/">ler mais</a>
+						</div>
+						
+						<div class="slider-date">21 de Maio, 2026</div>
+						
+					</div>
+				</div>
+			</div>
+		</div>
+
+	</div>
+
+	
+	<div class="slider-item">
+
+		<div class="slider-item-bg" style="background-image:url(https://www.fragmentoscaos.eu/wp-content/uploads/2026/04/a3036962-24bb-4144-9dac-9b29fb7d8e55.png);"></div>
+
+		<div class="cv-container image-overlay">
+			<div class="cv-outer">
+				<div class="cv-inner">
+					<div class="slider-info">
+
+								
+
+												<div class="slider-categories">
+							<a href="https://www.fragmentoscaos.eu/category/sem-categoria/" rel="category tag">Democracia e Sociedade</a>						</div> 
+												
+						<h2 class="slider-title"> 
+							<a href="https://www.fragmentoscaos.eu/2026/04/28/portugal-como-se-enterrou-a-ferrovia-para-coroar-o-imperio-do-pneu/">Portugal: Como se Enterrou a Ferrovia para Coroar o Império do Pneu</a>	
+						</h2>
+						
+						<div class="slider-content"><p>BOX DE FACTOS Portugal teve uma rede ferroviária muito mais capilar, com transporte de passageiros, mercadorias, correio, pequena carga e ligação efectiva ao território. A Sorefame representou durante décadas uma&hellip;</p></div>
+						
+						<div class="slider-read-more">
+							<a href="https://www.fragmentoscaos.eu/2026/04/28/portugal-como-se-enterrou-a-ferrovia-para-coroar-o-imperio-do-pneu/">ler mais</a>
+						</div>
+						
+						<div class="slider-date">28 de Abril, 2026</div>
+						
+					</div>
+				</div>
+			</div>
+		</div>
+
+	</div>
+
+	
+	<div class="slider-item">
+
+		<div class="slider-item-bg" style="background-image:url(https://www.fragmentoscaos.eu/wp-content/uploads/2026/05/file_00000000a7047243a9b5e7e87715c0f4.png);"></div>
+
+		<div class="cv-container image-overlay">
+			<div class="cv-outer">
+				<div class="cv-inner">
+					<div class="slider-info">
+
+								
+
+												<div class="slider-categories">
+							<a href="https://www.fragmentoscaos.eu/category/sem-categoria/" rel="category tag">Democracia e Sociedade</a>						</div> 
+												
+						<h2 class="slider-title"> 
+							<a href="https://www.fragmentoscaos.eu/2026/05/21/riche-1989-quando-a-europa-ja-sonhava-com-uma-saude-digital-integrada/">RICHE 1989: Quando a Europa Já Sonhava com uma Saúde Digital Integrada</a>	
+						</h2>
+						
+						<div class="slider-content"><p>BOX DE FACTOS RICHE significava Réseau d’Information et de Communication Hospitalier Européen. O projecto foi apresentado num artigo do ICL Technical Journal, em Novembro de 1990. O objectivo era criar&hellip;</p></div>
+						
+						<div class="slider-read-more">
+							<a href="https://www.fragmentoscaos.eu/2026/05/21/riche-1989-quando-a-europa-ja-sonhava-com-uma-saude-digital-integrada/">ler mais</a>
+						</div>
+						
+						<div class="slider-date">21 de Maio, 2026</div>
+						
+					</div>
+				</div>
+			</div>
+		</div>
+
+	</div>
+
+	
+</div><!-- #featured-slider -->
+
+</div><!-- .featured-slider-area -->
+<div class="main-content clear-fix boxed-wrapper" data-layout="col1-rsidebar" data-sidebar-sticky="1">
+	
+	<!-- Main Container -->
+<div class="main-container">
+	
+	<ul class="blog-grid"><li>			<article id="post-2601211" class="blog-post post-2601211 post type-post status-publish format-standard has-post-thumbnail hentry category-cronicas tag-25-de-abril tag-democracia tag-direitos-fundamentais tag-economia tag-educacao tag-portugal tag-sns tag-transparencia">
+				
+				<div class="post-media">
+					<a href="https://www.fragmentoscaos.eu/2026/12/11/portugal-o-pais-que-comemora-o-futuro/"></a>
+					<img width="1140" height="641" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_0000000090148210b70ed3dcae420728-1140x641.png" class="attachment-ashe-full-thumbnail size-ashe-full-thumbnail wp-post-image" alt="" decoding="async" fetchpriority="high" srcset="https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_0000000090148210b70ed3dcae420728-1140x641.png 1140w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_0000000090148210b70ed3dcae420728-300x169.png 300w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_0000000090148210b70ed3dcae420728-768x432.png 768w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_0000000090148210b70ed3dcae420728-1024x576.png 1024w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_0000000090148210b70ed3dcae420728-1536x864.png 1536w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_0000000090148210b70ed3dcae420728.png 1672w" sizes="(max-width: 1140px) 100vw, 1140px" />				</div>
+
+				<header class="post-header">
+
+			 		<div class="post-categories"><a href="https://www.fragmentoscaos.eu/category/cronicas/" rel="category tag">Crónicas</a> </div>
+										<h2 class="post-title">
+						<a href="https://www.fragmentoscaos.eu/2026/12/11/portugal-o-pais-que-comemora-o-futuro/">Portugal — O país que comemora o futuro sem conseguir construir o presente</a>
+					</h2>
+					
+										<div class="post-meta clear-fix">
+
+													<span class="post-date">11 de Dezembro, 2026</span>
+												
+						<span class="meta-sep">/</span>
+						
+						<span class="post-comments">Comentários fechados<span class="screen-reader-text"> em Portugal — O país que comemora o futuro sem conseguir construir o presente</span></span>
+					</div>
+					
+				</header>
+
+				
+				<div class="post-content">
+					<p>Entre a memória de Abril e a experiência quotidiana dos portugueses, uma reflexão sobre a distância entre as promessas democráticas, os anúncios políticos e os resultados concretos das instituições.</p>				</div>
+
+				
+				<div class="read-more">
+					<a href="https://www.fragmentoscaos.eu/2026/12/11/portugal-o-pais-que-comemora-o-futuro/">ler mais</a>
+				</div>
+				
+				<footer class="post-footer">
+
+										<span class="post-author">
+						<a href="https://www.fragmentoscaos.eu/author/fgoncalves/">
+							<img alt='' src='https://secure.gravatar.com/avatar/a02910d9cc3f9ad2a6a12b4f2129de6b09c707e9bd8106f2fb28a6579e464edc?s=30&#038;d=identicon&#038;r=g' srcset='https://secure.gravatar.com/avatar/a02910d9cc3f9ad2a6a12b4f2129de6b09c707e9bd8106f2fb28a6579e464edc?s=60&#038;d=identicon&#038;r=g 2x' class='avatar avatar-30 photo' height='30' width='30' decoding='async'/>						</a>
+						<a href="https://www.fragmentoscaos.eu/author/fgoncalves/" rel="author">fgoncalves</a>	
+					</span>
+					
+						
+	<div class="post-share">
+
+		
+		
+		
+		
+				<a class="linkedin-share" target="_blank" href="http://www.linkedin.com/shareArticle?url=https://www.fragmentoscaos.eu/2026/12/11/portugal-o-pais-que-comemora-o-futuro/&#038;title=Portugal%20—%20O%20país%20que%20comemora%20o%20futuro%20sem%20conseguir%20construir%20o%20presente">
+			<i class="fa-brands fa-linkedin"></i>
+		</a>
+		
+		
+		
+	</div>
+						
+				</footer>
+
+				<!-- Related Posts -->
+				
+			<div class="related-posts">
+				<h3>Também poderá gostar</h3>
+
+				
+					<section>
+						<a href="https://www.fragmentoscaos.eu/2026/09/11/36-anos-a-ligar-a-universidade-as-empresas-ainda-estamos-a-procura-da-ficha/"><img width="500" height="330" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/09/790512415_28521310384129749_8807774668161193024_n-500x330.jpg" class="attachment-ashe-grid-thumbnail size-ashe-grid-thumbnail wp-post-image" alt="" decoding="async" /></a>
+						<h4><a href="https://www.fragmentoscaos.eu/2026/09/11/36-anos-a-ligar-a-universidade-as-empresas-ainda-estamos-a-procura-da-ficha/">36 anos a ligar a Universidade às empresas — ainda estamos à procura da ficha</a></h4>
+						<span class="related-post-date">11 de Setembro, 2026</span>
+					</section>
+
+				
+					<section>
+						<a href="https://www.fragmentoscaos.eu/2026/07/17/o-clube-dos-escolhidos/"><img width="500" height="330" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/07/file_00000000ea1471f4bc17689ab93acf4d-500x330.png" class="attachment-ashe-grid-thumbnail size-ashe-grid-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" /></a>
+						<h4><a href="https://www.fragmentoscaos.eu/2026/07/17/o-clube-dos-escolhidos/">O Clube dos Escolhidos</a></h4>
+						<span class="related-post-date">17 de Julho, 2026</span>
+					</section>
+
+				
+					<section>
+						<a href="https://www.fragmentoscaos.eu/2026/07/24/a-republica-dos-intocaveis-2/"><img width="500" height="330" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/07/file_00000000174881f481c71c0360d3006e-500x330.png" class="attachment-ashe-grid-thumbnail size-ashe-grid-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" /></a>
+						<h4><a href="https://www.fragmentoscaos.eu/2026/07/24/a-republica-dos-intocaveis-2/">O País onde o Crime dos Intocáveis Prescreve</a></h4>
+						<span class="related-post-date">24 de Julho, 2026</span>
+					</section>
+
+				
+				<div class="clear-fix"></div>
+			</div>
+
+			
+			</article>
+		
+			</li><li>			<article id="post-270820263584" class="blog-post post-270820263584 post type-post status-publish format-standard has-post-thumbnail hentry category-cronicas category-sociedade-e-politica tag-administracao-publica tag-gestao-publica tag-governacao tag-peter-drucker tag-portugal">
+				
+				<div class="post-media">
+					<a href="https://www.fragmentoscaos.eu/2026/12/11/peter-drucker-estado-portugal-governacao-resultados/"></a>
+					<img width="1140" height="642" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/11/file_000000003bec81f4a623ed3006c8ea41-1140x642.png" class="attachment-ashe-full-thumbnail size-ashe-full-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://www.fragmentoscaos.eu/wp-content/uploads/2026/11/file_000000003bec81f4a623ed3006c8ea41-1140x642.png 1140w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/11/file_000000003bec81f4a623ed3006c8ea41-300x169.png 300w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/11/file_000000003bec81f4a623ed3006c8ea41-1024x576.png 1024w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/11/file_000000003bec81f4a623ed3006c8ea41-768x432.png 768w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/11/file_000000003bec81f4a623ed3006c8ea41-1536x864.png 1536w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/11/file_000000003bec81f4a623ed3006c8ea41.png 1672w" sizes="auto, (max-width: 1140px) 100vw, 1140px" />				</div>
+
+				<header class="post-header">
+
+			 		<div class="post-categories"><a href="https://www.fragmentoscaos.eu/category/cronicas/" rel="category tag">Crónicas</a>,&nbsp;&nbsp;<a href="https://www.fragmentoscaos.eu/category/sociedade-e-politica/" rel="category tag">Sociedade e politica</a> </div>
+										<h2 class="post-title">
+						<a href="https://www.fragmentoscaos.eu/2026/12/11/peter-drucker-estado-portugal-governacao-resultados/">O Estado que confunde movimento com progresso — Peter Drucker e a arte de governar Portugal</a>
+					</h2>
+					
+										<div class="post-meta clear-fix">
+
+													<span class="post-date">11 de Dezembro, 2026</span>
+												
+						<span class="meta-sep">/</span>
+						
+						<span class="post-comments">Comentários fechados<span class="screen-reader-text"> em O Estado que confunde movimento com progresso — Peter Drucker e a arte de governar Portugal</span></span>
+					</div>
+					
+				</header>
+
+				
+				<div class="post-content">
+					<p>Uma reflexão crítica sobre a governação portuguesa à luz de Peter Drucker: missão, eficácia, resultados, conhecimento e capacidade de mudança, com indicadores da OCDE, Eurostat e Comissão Europeia.</p>				</div>
+
+				
+				<div class="read-more">
+					<a href="https://www.fragmentoscaos.eu/2026/12/11/peter-drucker-estado-portugal-governacao-resultados/">ler mais</a>
+				</div>
+				
+				<footer class="post-footer">
+
+										<span class="post-author">
+						<a href="https://www.fragmentoscaos.eu/author/fgoncalves/">
+							<img alt='' src='https://secure.gravatar.com/avatar/a02910d9cc3f9ad2a6a12b4f2129de6b09c707e9bd8106f2fb28a6579e464edc?s=30&#038;d=identicon&#038;r=g' srcset='https://secure.gravatar.com/avatar/a02910d9cc3f9ad2a6a12b4f2129de6b09c707e9bd8106f2fb28a6579e464edc?s=60&#038;d=identicon&#038;r=g 2x' class='avatar avatar-30 photo' height='30' width='30' loading='lazy' decoding='async'/>						</a>
+						<a href="https://www.fragmentoscaos.eu/author/fgoncalves/" rel="author">fgoncalves</a>	
+					</span>
+					
+						
+	<div class="post-share">
+
+		
+		
+		
+		
+				<a class="linkedin-share" target="_blank" href="http://www.linkedin.com/shareArticle?url=https://www.fragmentoscaos.eu/2026/12/11/peter-drucker-estado-portugal-governacao-resultados/&#038;title=O%20Estado%20que%20confunde%20movimento%20com%20progresso%20—%20Peter%20Drucker%20e%20a%20arte%20de%20governar%20Portugal">
+			<i class="fa-brands fa-linkedin"></i>
+		</a>
+		
+		
+		
+	</div>
+						
+				</footer>
+
+				<!-- Related Posts -->
+				
+			<div class="related-posts">
+				<h3>Também poderá gostar</h3>
+
+				
+					<section>
+						<a href="https://www.fragmentoscaos.eu/2026/09/22/as-tragicas-provacoes-de-sao-luis-de-montenegro/"><img width="500" height="330" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/09/file_00000000131081f4b8cc998a1216c0e3-500x330.png" class="attachment-ashe-grid-thumbnail size-ashe-grid-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" /></a>
+						<h4><a href="https://www.fragmentoscaos.eu/2026/09/22/as-tragicas-provacoes-de-sao-luis-de-montenegro/">As Trágicas Provações de São Luís de Montenegro</a></h4>
+						<span class="related-post-date">22 de Setembro, 2026</span>
+					</section>
+
+				
+					<section>
+						<a href="https://www.fragmentoscaos.eu/2026/10/13/quando-a-sobrevivencia-passa-a-parecer-destino/"><img width="500" height="330" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/10/file_00000000a868821081240de54f3c9e73-500x330.png" class="attachment-ashe-grid-thumbnail size-ashe-grid-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" /></a>
+						<h4><a href="https://www.fragmentoscaos.eu/2026/10/13/quando-a-sobrevivencia-passa-a-parecer-destino/">Quando a sobrevivência passa a parecer destino</a></h4>
+						<span class="related-post-date">13 de Outubro, 2026</span>
+					</section>
+
+				
+					<section>
+						<a href="https://www.fragmentoscaos.eu/2026/10/06/finalmente-um-empresario-portugues-olhou-para-o-espelho/"><img width="500" height="330" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/09/file_000000008f4c8210a67469e0f236e39b-500x330.png" class="attachment-ashe-grid-thumbnail size-ashe-grid-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" /></a>
+						<h4><a href="https://www.fragmentoscaos.eu/2026/10/06/finalmente-um-empresario-portugues-olhou-para-o-espelho/">Finalmente um Empresário Português Olhou para o Espelho</a></h4>
+						<span class="related-post-date">6 de Outubro, 2026</span>
+					</section>
+
+				
+				<div class="clear-fix"></div>
+			</div>
+
+			
+			</article>
+		
+			</li><li>			<article id="post-270820263599" class="blog-post post-270820263599 post type-post status-publish format-standard has-post-thumbnail hentry category-cronicas category-sociedade category-tecnologia tag-2012-2026 tag-aprendizagem-continua tag-inovacao tag-portugal tag-produtividade tag-progresso">
+				
+				<div class="post-media">
+					<a href="https://www.fragmentoscaos.eu/2026/12/11/portugal-e-o-comboio-do-progresso-o-aviso-de-2012/"></a>
+					<img width="1140" height="642" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/11/file_000000009a488210b5927d52958471f4-1140x642.png" class="attachment-ashe-full-thumbnail size-ashe-full-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://www.fragmentoscaos.eu/wp-content/uploads/2026/11/file_000000009a488210b5927d52958471f4-1140x642.png 1140w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/11/file_000000009a488210b5927d52958471f4-300x169.png 300w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/11/file_000000009a488210b5927d52958471f4-1024x576.png 1024w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/11/file_000000009a488210b5927d52958471f4-768x432.png 768w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/11/file_000000009a488210b5927d52958471f4-1536x864.png 1536w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/11/file_000000009a488210b5927d52958471f4.png 1672w" sizes="auto, (max-width: 1140px) 100vw, 1140px" />				</div>
+
+				<header class="post-header">
+
+			 		<div class="post-categories"><a href="https://www.fragmentoscaos.eu/category/cronicas/" rel="category tag">Crónicas</a>,&nbsp;&nbsp;<a href="https://www.fragmentoscaos.eu/category/sociedade/" rel="category tag">Sociedade</a>,&nbsp;&nbsp;<a href="https://www.fragmentoscaos.eu/category/tecnologia/" rel="category tag">Tecnologia</a> </div>
+										<h2 class="post-title">
+						<a href="https://www.fragmentoscaos.eu/2026/12/11/portugal-e-o-comboio-do-progresso-o-aviso-de-2012/">Portugal e o comboio do progresso: o aviso de 2012 que continua à espera de resposta</a>
+					</h2>
+					
+										<div class="post-meta clear-fix">
+
+													<span class="post-date">11 de Dezembro, 2026</span>
+												
+						<span class="meta-sep">/</span>
+						
+						<a href="https://www.fragmentoscaos.eu/2026/12/11/portugal-e-o-comboio-do-progresso-o-aviso-de-2012/#respond" class="post-comments" >0 comentários</a>
+					</div>
+					
+				</header>
+
+				
+				<div class="post-content">
+					<p>Quase catorze anos depois de uma reflexão sobre conhecimento, inovação e aprendizagem permanente, o país aproxima-se da média europeia — mas continua a tropeçar na arte de transformar talento em futuro.</p>				</div>
+
+				
+				<div class="read-more">
+					<a href="https://www.fragmentoscaos.eu/2026/12/11/portugal-e-o-comboio-do-progresso-o-aviso-de-2012/">ler mais</a>
+				</div>
+				
+				<footer class="post-footer">
+
+										<span class="post-author">
+						<a href="https://www.fragmentoscaos.eu/author/fgoncalves/">
+							<img alt='' src='https://secure.gravatar.com/avatar/a02910d9cc3f9ad2a6a12b4f2129de6b09c707e9bd8106f2fb28a6579e464edc?s=30&#038;d=identicon&#038;r=g' srcset='https://secure.gravatar.com/avatar/a02910d9cc3f9ad2a6a12b4f2129de6b09c707e9bd8106f2fb28a6579e464edc?s=60&#038;d=identicon&#038;r=g 2x' class='avatar avatar-30 photo' height='30' width='30' loading='lazy' decoding='async'/>						</a>
+						<a href="https://www.fragmentoscaos.eu/author/fgoncalves/" rel="author">fgoncalves</a>	
+					</span>
+					
+						
+	<div class="post-share">
+
+		
+		
+		
+		
+				<a class="linkedin-share" target="_blank" href="http://www.linkedin.com/shareArticle?url=https://www.fragmentoscaos.eu/2026/12/11/portugal-e-o-comboio-do-progresso-o-aviso-de-2012/&#038;title=Portugal%20e%20o%20comboio%20do%20progresso:%20o%20aviso%20de%202012%20que%20continua%20à%20espera%20de%20resposta">
+			<i class="fa-brands fa-linkedin"></i>
+		</a>
+		
+		
+		
+	</div>
+						
+				</footer>
+
+				<!-- Related Posts -->
+				
+			<div class="related-posts">
+				<h3>Também poderá gostar</h3>
+
+				
+					<section>
+						<a href="https://www.fragmentoscaos.eu/2026/11/16/putin-e-a-desagregacao-interna-das-democracias/"><img width="500" height="330" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/11/file_0000000016d88210a01090e485c59334-500x330.png" class="attachment-ashe-grid-thumbnail size-ashe-grid-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" /></a>
+						<h4><a href="https://www.fragmentoscaos.eu/2026/11/16/putin-e-a-desagregacao-interna-das-democracias/">Putin não precisa de destruir o Ocidente — as democracias estão a enfraquecer por dentro</a></h4>
+						<span class="related-post-date">16 de Novembro, 2026</span>
+					</section>
+
+				
+					<section>
+						<a href="https://www.fragmentoscaos.eu/2026/07/31/o-credito-e-privado-a-imparidade-e-de-todos/"><img width="500" height="330" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/07/file_00000000f0ac8243809880c5704052b1-500x330.png" class="attachment-ashe-grid-thumbnail size-ashe-grid-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" /></a>
+						<h4><a href="https://www.fragmentoscaos.eu/2026/07/31/o-credito-e-privado-a-imparidade-e-de-todos/">O crédito é privado, a imparidade é de todos</a></h4>
+						<span class="related-post-date">31 de Julho, 2026</span>
+					</section>
+
+				
+					<section>
+						<a href="https://www.fragmentoscaos.eu/2026/08/26/a-servidao-humana-no-seculo-xxi/"><img width="500" height="330" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/08/file_00000000e1f48210981a5bd194902f9c-500x330.png" class="attachment-ashe-grid-thumbnail size-ashe-grid-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" /></a>
+						<h4><a href="https://www.fragmentoscaos.eu/2026/08/26/a-servidao-humana-no-seculo-xxi/">A Servidão Humana no Século XXI</a></h4>
+						<span class="related-post-date">26 de Agosto, 2026</span>
+					</section>
+
+				
+				<div class="clear-fix"></div>
+			</div>
+
+			
+			</article>
+		
+			</li><li>			<article id="post-270820263961" class="blog-post post-270820263961 post type-post status-publish format-standard has-post-thumbnail hentry category-cronicas tag-corrupcao tag-democracia tag-justica tag-livros tag-memoria-historica tag-portugal">
+				
+				<div class="post-media">
+					<a href="https://www.fragmentoscaos.eu/2026/12/11/apresentacao-livro-o-preco-da-impunidade/"></a>
+					<img width="1140" height="642" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_00000000d2fc821094c4a500def3aab7-1140x642.png" class="attachment-ashe-full-thumbnail size-ashe-full-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_00000000d2fc821094c4a500def3aab7-1140x642.png 1140w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_00000000d2fc821094c4a500def3aab7-300x169.png 300w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_00000000d2fc821094c4a500def3aab7-1024x576.png 1024w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_00000000d2fc821094c4a500def3aab7-768x432.png 768w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_00000000d2fc821094c4a500def3aab7-1536x864.png 1536w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_00000000d2fc821094c4a500def3aab7.png 1672w" sizes="auto, (max-width: 1140px) 100vw, 1140px" />				</div>
+
+				<header class="post-header">
+
+			 		<div class="post-categories"><a href="https://www.fragmentoscaos.eu/category/cronicas/" rel="category tag">Crónicas</a> </div>
+										<h2 class="post-title">
+						<a href="https://www.fragmentoscaos.eu/2026/12/11/apresentacao-livro-o-preco-da-impunidade/">O Preço da Impunidade — um livro para que cinquenta anos não desapareçam na bruma da História</a>
+					</h2>
+					
+										<div class="post-meta clear-fix">
+
+													<span class="post-date">11 de Dezembro, 2026</span>
+												
+						<span class="meta-sep">/</span>
+						
+						<span class="post-comments">Comentários fechados<span class="screen-reader-text"> em O Preço da Impunidade — um livro para que cinquenta anos não desapareçam na bruma da História</span></span>
+					</div>
+					
+				</header>
+
+				
+				<div class="post-content">
+					<p>Apresentação da primeira edição de trabalho de O Preço da Impunidade, investigação documental sobre corrupção, fraude e dinheiros públicos em Portugal (1976–2026).</p>				</div>
+
+				
+				<div class="read-more">
+					<a href="https://www.fragmentoscaos.eu/2026/12/11/apresentacao-livro-o-preco-da-impunidade/">ler mais</a>
+				</div>
+				
+				<footer class="post-footer">
+
+										<span class="post-author">
+						<a href="https://www.fragmentoscaos.eu/author/fgoncalves/">
+							<img alt='' src='https://secure.gravatar.com/avatar/a02910d9cc3f9ad2a6a12b4f2129de6b09c707e9bd8106f2fb28a6579e464edc?s=30&#038;d=identicon&#038;r=g' srcset='https://secure.gravatar.com/avatar/a02910d9cc3f9ad2a6a12b4f2129de6b09c707e9bd8106f2fb28a6579e464edc?s=60&#038;d=identicon&#038;r=g 2x' class='avatar avatar-30 photo' height='30' width='30' loading='lazy' decoding='async'/>						</a>
+						<a href="https://www.fragmentoscaos.eu/author/fgoncalves/" rel="author">fgoncalves</a>	
+					</span>
+					
+						
+	<div class="post-share">
+
+		
+		
+		
+		
+				<a class="linkedin-share" target="_blank" href="http://www.linkedin.com/shareArticle?url=https://www.fragmentoscaos.eu/2026/12/11/apresentacao-livro-o-preco-da-impunidade/&#038;title=O%20Preço%20da%20Impunidade%20—%20um%20livro%20para%20que%20cinquenta%20anos%20não%20desapareçam%20na%20bruma%20da%20História">
+			<i class="fa-brands fa-linkedin"></i>
+		</a>
+		
+		
+		
+	</div>
+						
+				</footer>
+
+				<!-- Related Posts -->
+				
+			<div class="related-posts">
+				<h3>Também poderá gostar</h3>
+
+				
+					<section>
+						<a href="https://www.fragmentoscaos.eu/2026/10/10/a-democracia-como-motor-da-evolucao/"><img width="500" height="330" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/09/file_00000000cd28820c8e58d75be66fd3ee-500x330.png" class="attachment-ashe-grid-thumbnail size-ashe-grid-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" /></a>
+						<h4><a href="https://www.fragmentoscaos.eu/2026/10/10/a-democracia-como-motor-da-evolucao/">A Democracia como Motor da Evolução</a></h4>
+						<span class="related-post-date">10 de Outubro, 2026</span>
+					</section>
+
+				
+					<section>
+						<a href="https://www.fragmentoscaos.eu/2026/10/26/o-orgulho-de-cumprir-a-palavra/"><img width="500" height="330" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/10/file_0000000013408211aff557e50251d8a3-500x330.png" class="attachment-ashe-grid-thumbnail size-ashe-grid-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" /></a>
+						<h4><a href="https://www.fragmentoscaos.eu/2026/10/26/o-orgulho-de-cumprir-a-palavra/">O orgulho de cumprir a palavra</a></h4>
+						<span class="related-post-date">26 de Outubro, 2026</span>
+					</section>
+
+				
+					<section>
+						<a href="https://www.fragmentoscaos.eu/2026/09/14/portugal-democracia-poderes-assimetricos/"><img width="500" height="330" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/09/file_00000000b8b481f58c44ad2fb1085741-500x330.png" class="attachment-ashe-grid-thumbnail size-ashe-grid-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" /></a>
+						<h4><a href="https://www.fragmentoscaos.eu/2026/09/14/portugal-democracia-poderes-assimetricos/">Portugal e a democracia dos poderes assimétricos</a></h4>
+						<span class="related-post-date">14 de Setembro, 2026</span>
+					</section>
+
+				
+				<div class="clear-fix"></div>
+			</div>
+
+			
+			</article>
+		
+			</li><li>			<article id="post-90008" class="blog-post post-90008 post type-post status-publish format-standard has-post-thumbnail hentry category-android category-inteligencia-artificial category-saude tag-android tag-gemma tag-ia-local tag-ladrilho tag-litert-lm tag-privacidade tag-quantizacao tag-qwen tag-rag tag-repeticao-espacada">
+				
+				<div class="post-media">
+					<a href="https://www.fragmentoscaos.eu/2026/12/10/ladrilho-ia-local-no-telemovel-litert-lm/"></a>
+					<img width="1140" height="684" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/ladrilho-cena-1140x684.jpg" class="attachment-ashe-full-thumbnail size-ashe-full-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/ladrilho-cena-1140x684.jpg 1140w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/ladrilho-cena-300x180.jpg 300w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/ladrilho-cena-767x460.jpg 767w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/ladrilho-cena-1024x614.jpg 1024w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/ladrilho-cena.jpg 1200w" sizes="auto, (max-width: 1140px) 100vw, 1140px" />				</div>
+
+				<header class="post-header">
+
+			 		<div class="post-categories"><a href="https://www.fragmentoscaos.eu/category/android/" rel="category tag">Android</a>,&nbsp;&nbsp;<a href="https://www.fragmentoscaos.eu/category/inteligencia-artificial/" rel="category tag">Inteligência Artificial</a>,&nbsp;&nbsp;<a href="https://www.fragmentoscaos.eu/category/saude/" rel="category tag">Saúde</a> </div>
+										<h2 class="post-title">
+						<a href="https://www.fragmentoscaos.eu/2026/12/10/ladrilho-ia-local-no-telemovel-litert-lm/">Ladrilho: IA local no telemóvel, sem internet, com saúde e azulejos para aprender</a>
+					</h2>
+					
+										<div class="post-meta clear-fix">
+
+													<span class="post-date">10 de Dezembro, 2026</span>
+												
+						<span class="meta-sep">/</span>
+						
+						<a href="https://www.fragmentoscaos.eu/2026/12/10/ladrilho-ia-local-no-telemovel-litert-lm/#respond" class="post-comments" >0 comentários</a>
+					</div>
+					
+				</header>
+
+				
+				<div class="post-content">
+					<p>O Ladrilho corre um modelo de linguagem no telemóvel com o LiteRT-LM, sem permissão de internet: conversa, saúde com fontes oficiais e avisos fixos, e aprendizagem em repetição espaçada. Como funciona por dentro, com referências, e os limites.</p>				</div>
+
+				
+				<div class="read-more">
+					<a href="https://www.fragmentoscaos.eu/2026/12/10/ladrilho-ia-local-no-telemovel-litert-lm/">ler mais</a>
+				</div>
+				
+				<footer class="post-footer">
+
+										<span class="post-author">
+						<a href="https://www.fragmentoscaos.eu/author/fgoncalves/">
+							<img alt='' src='https://secure.gravatar.com/avatar/a02910d9cc3f9ad2a6a12b4f2129de6b09c707e9bd8106f2fb28a6579e464edc?s=30&#038;d=identicon&#038;r=g' srcset='https://secure.gravatar.com/avatar/a02910d9cc3f9ad2a6a12b4f2129de6b09c707e9bd8106f2fb28a6579e464edc?s=60&#038;d=identicon&#038;r=g 2x' class='avatar avatar-30 photo' height='30' width='30' loading='lazy' decoding='async'/>						</a>
+						<a href="https://www.fragmentoscaos.eu/author/fgoncalves/" rel="author">fgoncalves</a>	
+					</span>
+					
+						
+	<div class="post-share">
+
+		
+		
+		
+		
+				<a class="linkedin-share" target="_blank" href="http://www.linkedin.com/shareArticle?url=https://www.fragmentoscaos.eu/2026/12/10/ladrilho-ia-local-no-telemovel-litert-lm/&#038;title=Ladrilho:%20IA%20local%20no%20telemóvel,%20sem%20internet,%20com%20saúde%20e%20azulejos%20para%20aprender">
+			<i class="fa-brands fa-linkedin"></i>
+		</a>
+		
+		
+		
+	</div>
+						
+				</footer>
+
+				<!-- Related Posts -->
+				
+			<div class="related-posts">
+				<h3>Também poderá gostar</h3>
+
+				
+					<section>
+						<a href="https://www.fragmentoscaos.eu/2026/11/27/softbancada-bancada-ferramentas-programadores-android/"><img width="500" height="330" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/11/softbancada-ilustracao-500x330.jpg" class="attachment-ashe-grid-thumbnail size-ashe-grid-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" /></a>
+						<h4><a href="https://www.fragmentoscaos.eu/2026/11/27/softbancada-bancada-ferramentas-programadores-android/">SoftBancada: uma bancada de ferramentas para programadores, toda no telemóvel</a></h4>
+						<span class="related-post-date">27 de Novembro, 2026</span>
+					</section>
+
+				
+					<section>
+						<a href="https://www.fragmentoscaos.eu/2026/12/08/softremoto-servidor-linux-no-telemovel-ssh-sftp-consola/"><img width="500" height="330" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/softremoto-destaque-500x330.jpg" class="attachment-ashe-grid-thumbnail size-ashe-grid-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" /></a>
+						<h4><a href="https://www.fragmentoscaos.eu/2026/12/08/softremoto-servidor-linux-no-telemovel-ssh-sftp-consola/">SoftRemoto: as pastas, o editor e a consola de um servidor Linux no telemóvel</a></h4>
+						<span class="related-post-date">8 de Dezembro, 2026</span>
+					</section>
+
+				
+					<section>
+						<a href="https://www.fragmentoscaos.eu/2026/11/30/softcorreio-servidor-email-python-app-android/"><img width="500" height="330" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/11/softcorreio-destaque-500x330.jpg" class="attachment-ashe-grid-thumbnail size-ashe-grid-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" /></a>
+						<h4><a href="https://www.fragmentoscaos.eu/2026/11/30/softcorreio-servidor-email-python-app-android/">SoftCorreio: um servidor de email em Python e uma app Android para o ler</a></h4>
+						<span class="related-post-date">30 de Novembro, 2026</span>
+					</section>
+
+				
+				<div class="clear-fix"></div>
+			</div>
+
+			
+			</article>
+		
+			</li><li>			<article id="post-270820263980" class="blog-post post-270820263980 post type-post status-publish format-standard has-post-thumbnail hentry category-tecnologia tag-android tag-camera2 tag-media-projection tag-multimedia tag-redes-p2p tag-rodacena tag-sistemas-distribuidos tag-softelabs">
+				
+				<div class="post-media">
+					<a href="https://www.fragmentoscaos.eu/2026/12/10/rodacena-1-4-arquitectura-colaboracao-audiovisual/"></a>
+					<img width="1140" height="642" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_0000000046a08210a75a160143324ba0-1140x642.png" class="attachment-ashe-full-thumbnail size-ashe-full-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_0000000046a08210a75a160143324ba0-1140x642.png 1140w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_0000000046a08210a75a160143324ba0-300x169.png 300w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_0000000046a08210a75a160143324ba0-1024x576.png 1024w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_0000000046a08210a75a160143324ba0-768x432.png 768w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_0000000046a08210a75a160143324ba0-1536x864.png 1536w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_0000000046a08210a75a160143324ba0.png 1672w" sizes="auto, (max-width: 1140px) 100vw, 1140px" />				</div>
+
+				<header class="post-header">
+
+			 		<div class="post-categories"><a href="https://www.fragmentoscaos.eu/category/tecnologia/" rel="category tag">Tecnologia</a> </div>
+										<h2 class="post-title">
+						<a href="https://www.fragmentoscaos.eu/2026/12/10/rodacena-1-4-arquitectura-colaboracao-audiovisual/">RodaCena 1.4.0 — Da rede de proximidade à colaboração audiovisual em directo</a>
+					</h2>
+					
+										<div class="post-meta clear-fix">
+
+													<span class="post-date">10 de Dezembro, 2026</span>
+												
+						<span class="meta-sep">/</span>
+						
+						<span class="post-comments">Comentários fechados<span class="screen-reader-text"> em RodaCena 1.4.0 — Da rede de proximidade à colaboração audiovisual em directo</span></span>
+					</div>
+					
+				</header>
+
+				
+				<div class="post-content">
+					<p>Arquitectura de uma plataforma Android SofteLabs com salas temporárias, arbitragem por token, reprodução sincronizada, partilha de ecrã e transmissão de câmara e microfone, sem servidor externo de sessão.</p>				</div>
+
+				
+				<div class="read-more">
+					<a href="https://www.fragmentoscaos.eu/2026/12/10/rodacena-1-4-arquitectura-colaboracao-audiovisual/">ler mais</a>
+				</div>
+				
+				<footer class="post-footer">
+
+										<span class="post-author">
+						<a href="https://www.fragmentoscaos.eu/author/fgoncalves/">
+							<img alt='' src='https://secure.gravatar.com/avatar/a02910d9cc3f9ad2a6a12b4f2129de6b09c707e9bd8106f2fb28a6579e464edc?s=30&#038;d=identicon&#038;r=g' srcset='https://secure.gravatar.com/avatar/a02910d9cc3f9ad2a6a12b4f2129de6b09c707e9bd8106f2fb28a6579e464edc?s=60&#038;d=identicon&#038;r=g 2x' class='avatar avatar-30 photo' height='30' width='30' loading='lazy' decoding='async'/>						</a>
+						<a href="https://www.fragmentoscaos.eu/author/fgoncalves/" rel="author">fgoncalves</a>	
+					</span>
+					
+						
+	<div class="post-share">
+
+		
+		
+		
+		
+				<a class="linkedin-share" target="_blank" href="http://www.linkedin.com/shareArticle?url=https://www.fragmentoscaos.eu/2026/12/10/rodacena-1-4-arquitectura-colaboracao-audiovisual/&#038;title=RodaCena%201.4.0%20—%20Da%20rede%20de%20proximidade%20à%20colaboração%20audiovisual%20em%20directo">
+			<i class="fa-brands fa-linkedin"></i>
+		</a>
+		
+		
+		
+	</div>
+						
+				</footer>
+
+				<!-- Related Posts -->
+				
+			<div class="related-posts">
+				<h3>Também poderá gostar</h3>
+
+				
+					<section>
+						<a href="https://www.fragmentoscaos.eu/2026/10/20/a-empresa-do-chefe-do-chefe-quando-a-hierarquia-comeca-a-trabalhar-contra-a-empresa/"><img width="500" height="330" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/10/file_00000000fc708210aa5aada84b39e758-500x330.png" class="attachment-ashe-grid-thumbnail size-ashe-grid-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" /></a>
+						<h4><a href="https://www.fragmentoscaos.eu/2026/10/20/a-empresa-do-chefe-do-chefe-quando-a-hierarquia-comeca-a-trabalhar-contra-a-empresa/">A Empresa do Chefe do Chefe — quando a hierarquia começa a trabalhar contra a empresa</a></h4>
+						<span class="related-post-date">20 de Outubro, 2026</span>
+					</section>
+
+				
+					<section>
+						<a href="https://www.fragmentoscaos.eu/2026/10/28/portugal-2030-o-pais-que-tem-de-deixar-de-apresentar-o-futuro-e-comecar-a-construi-lo/"><img width="500" height="330" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/10/file_0000000003cc820c9d27f39179a122a7-500x330.png" class="attachment-ashe-grid-thumbnail size-ashe-grid-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" /></a>
+						<h4><a href="https://www.fragmentoscaos.eu/2026/10/28/portugal-2030-o-pais-que-tem-de-deixar-de-apresentar-o-futuro-e-comecar-a-construi-lo/">Portugal 2030: o país que tem de deixar de apresentar o futuro e começar a construí-lo</a></h4>
+						<span class="related-post-date">28 de Outubro, 2026</span>
+					</section>
+
+				
+					<section>
+						<a href="https://www.fragmentoscaos.eu/2026/08/28/a-revolucao-silenciosa-o-nascimento-do-computador-cognitivo/"><img width="500" height="330" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/08/file_000000005fb881f4ba96f48a73329312-500x330.png" class="attachment-ashe-grid-thumbnail size-ashe-grid-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" /></a>
+						<h4><a href="https://www.fragmentoscaos.eu/2026/08/28/a-revolucao-silenciosa-o-nascimento-do-computador-cognitivo/">A Revolução Silenciosa: O Nascimento do Computador Cognitivo</a></h4>
+						<span class="related-post-date">28 de Agosto, 2026</span>
+					</section>
+
+				
+				<div class="clear-fix"></div>
+			</div>
+
+			
+			</article>
+		
+			</li><li>			<article id="post-1701" class="blog-post post-1701 post type-post status-publish format-standard has-post-thumbnail hentry category-tecnologia tag-android tag-contentores tag-docker tag-linux tag-softelabs tag-ssh tag-tailscale">
+				
+				<div class="post-media">
+					<a href="https://www.fragmentoscaos.eu/2026/12/09/softelabs-dockermanager-17-administracao-docker-android/"></a>
+					<img width="1140" height="642" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_000000009f548210a5aecfb56d286db0-1140x642.png" class="attachment-ashe-full-thumbnail size-ashe-full-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_000000009f548210a5aecfb56d286db0-1140x642.png 1140w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_000000009f548210a5aecfb56d286db0-300x169.png 300w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_000000009f548210a5aecfb56d286db0-1024x576.png 1024w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_000000009f548210a5aecfb56d286db0-768x432.png 768w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_000000009f548210a5aecfb56d286db0-1536x864.png 1536w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_000000009f548210a5aecfb56d286db0.png 1672w" sizes="auto, (max-width: 1140px) 100vw, 1140px" />				</div>
+
+				<header class="post-header">
+
+			 		<div class="post-categories"><a href="https://www.fragmentoscaos.eu/category/tecnologia/" rel="category tag">Tecnologia</a> </div>
+										<h2 class="post-title">
+						<a href="https://www.fragmentoscaos.eu/2026/12/09/softelabs-dockermanager-17-administracao-docker-android/">SofteLabs DockerManager 1.7 — A administração Docker na palma da mão</a>
+					</h2>
+					
+										<div class="post-meta clear-fix">
+
+													<span class="post-date">9 de Dezembro, 2026</span>
+												
+						<span class="meta-sep">/</span>
+						
+						<span class="post-comments">Comentários fechados<span class="screen-reader-text"> em SofteLabs DockerManager 1.7 — A administração Docker na palma da mão</span></span>
+					</div>
+					
+				</header>
+
+				
+				<div class="post-content">
+					<p>Uma consola Android para gerir contentores Docker, importar imagens públicas e administrar servidores Ubuntu por SSH, com credenciais cifradas e controlo da exposição de rede.</p>				</div>
+
+				
+				<div class="read-more">
+					<a href="https://www.fragmentoscaos.eu/2026/12/09/softelabs-dockermanager-17-administracao-docker-android/">ler mais</a>
+				</div>
+				
+				<footer class="post-footer">
+
+										<span class="post-author">
+						<a href="https://www.fragmentoscaos.eu/author/fgoncalves/">
+							<img alt='' src='https://secure.gravatar.com/avatar/a02910d9cc3f9ad2a6a12b4f2129de6b09c707e9bd8106f2fb28a6579e464edc?s=30&#038;d=identicon&#038;r=g' srcset='https://secure.gravatar.com/avatar/a02910d9cc3f9ad2a6a12b4f2129de6b09c707e9bd8106f2fb28a6579e464edc?s=60&#038;d=identicon&#038;r=g 2x' class='avatar avatar-30 photo' height='30' width='30' loading='lazy' decoding='async'/>						</a>
+						<a href="https://www.fragmentoscaos.eu/author/fgoncalves/" rel="author">fgoncalves</a>	
+					</span>
+					
+						
+	<div class="post-share">
+
+		
+		
+		
+		
+				<a class="linkedin-share" target="_blank" href="http://www.linkedin.com/shareArticle?url=https://www.fragmentoscaos.eu/2026/12/09/softelabs-dockermanager-17-administracao-docker-android/&#038;title=SofteLabs%20DockerManager%201.7%20—%20A%20administração%20Docker%20na%20palma%20da%20mão">
+			<i class="fa-brands fa-linkedin"></i>
+		</a>
+		
+		
+		
+	</div>
+						
+				</footer>
+
+				<!-- Related Posts -->
+				
+			<div class="related-posts">
+				<h3>Também poderá gostar</h3>
+
+				
+					<section>
+						<a href="https://www.fragmentoscaos.eu/2026/08/21/a-empresa-que-continua-a-pagar-renda-pelo-software/"><img width="500" height="330" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/08/file_00000000162482439ca57ba4da7665b2-500x330.png" class="attachment-ashe-grid-thumbnail size-ashe-grid-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" /></a>
+						<h4><a href="https://www.fragmentoscaos.eu/2026/08/21/a-empresa-que-continua-a-pagar-renda-pelo-software/">A Empresa que Continua a Pagar Renda pelo Software</a></h4>
+						<span class="related-post-date">21 de Agosto, 2026</span>
+					</section>
+
+				
+					<section>
+						<a href="https://www.fragmentoscaos.eu/2026/10/29/quando-a-logistica-comecou-a-reconhecer-o-mundo-real/"><img width="500" height="330" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/10/file_00000000698c81f49690a811492e9111-500x330.png" class="attachment-ashe-grid-thumbnail size-ashe-grid-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" /></a>
+						<h4><a href="https://www.fragmentoscaos.eu/2026/10/29/quando-a-logistica-comecou-a-reconhecer-o-mundo-real/">Quando a Logística Começou a Reconhecer o Mundo Real</a></h4>
+						<span class="related-post-date">29 de Outubro, 2026</span>
+					</section>
+
+				
+					<section>
+						<a href="https://www.fragmentoscaos.eu/2026/10/03/a-crise-do-cobol-nao-e-uma-crise-do-cobol/"><img width="500" height="330" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/10/file_00000000bc3481f4a55eab86deae2e30-500x330.png" class="attachment-ashe-grid-thumbnail size-ashe-grid-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" /></a>
+						<h4><a href="https://www.fragmentoscaos.eu/2026/10/03/a-crise-do-cobol-nao-e-uma-crise-do-cobol/">A Crise do COBOL Não É uma Crise do COBOL</a></h4>
+						<span class="related-post-date">3 de Outubro, 2026</span>
+					</section>
+
+				
+				<div class="clear-fix"></div>
+			</div>
+
+			
+			</article>
+		
+			</li><li>			<article id="post-260912" class="blog-post post-260912 post type-post status-publish format-standard has-post-thumbnail hentry category-engenharia-de-sistemas category-tecnologia tag-android tag-kvm tag-kvmmanager tag-libvirt tag-linux tag-qemu tag-softelabs tag-ssh tag-virtualizacao tag-vnc">
+				
+				<div class="post-media">
+					<a href="https://www.fragmentoscaos.eu/2026/12/09/kvmmanager-administracao-servidores-virtuais-kvm-no-bolso/"></a>
+					<img width="1140" height="641" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_00000000e7c881f4ba0e5c561a80fa65-1140x641.png" class="attachment-ashe-full-thumbnail size-ashe-full-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_00000000e7c881f4ba0e5c561a80fa65-1140x641.png 1140w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_00000000e7c881f4ba0e5c561a80fa65-300x169.png 300w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_00000000e7c881f4ba0e5c561a80fa65-1024x576.png 1024w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_00000000e7c881f4ba0e5c561a80fa65-768x432.png 768w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_00000000e7c881f4ba0e5c561a80fa65-1536x864.png 1536w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_00000000e7c881f4ba0e5c561a80fa65.png 1672w" sizes="auto, (max-width: 1140px) 100vw, 1140px" />				</div>
+
+				<header class="post-header">
+
+			 		<div class="post-categories"><a href="https://www.fragmentoscaos.eu/category/engenharia-de-sistemas/" rel="category tag">Engenharia de Sistemas</a>,&nbsp;&nbsp;<a href="https://www.fragmentoscaos.eu/category/tecnologia/" rel="category tag">Tecnologia</a> </div>
+										<h2 class="post-title">
+						<a href="https://www.fragmentoscaos.eu/2026/12/09/kvmmanager-administracao-servidores-virtuais-kvm-no-bolso/">KvmManager — Um centro de administração de servidores virtuais KVM no bolso</a>
+					</h2>
+					
+										<div class="post-meta clear-fix">
+
+													<span class="post-date">9 de Dezembro, 2026</span>
+												
+						<span class="meta-sep">/</span>
+						
+						<span class="post-comments">Comentários fechados<span class="screen-reader-text"> em KvmManager — Um centro de administração de servidores virtuais KVM no bolso</span></span>
+					</div>
+					
+				</header>
+
+				
+				<div class="post-content">
+					<p>A SofteLabs transforma o Android numa consola de administração KVM/libvirt: criar, monitorizar e controlar máquinas virtuais, gerir redes e armazenamento e aceder ao ecrã dos sistemas convidados por VNC sobre SSH, sem instalar um agente proprietário no servidor.</p>				</div>
+
+				
+				<div class="read-more">
+					<a href="https://www.fragmentoscaos.eu/2026/12/09/kvmmanager-administracao-servidores-virtuais-kvm-no-bolso/">ler mais</a>
+				</div>
+				
+				<footer class="post-footer">
+
+										<span class="post-author">
+						<a href="https://www.fragmentoscaos.eu/author/fgoncalves/">
+							<img alt='' src='https://secure.gravatar.com/avatar/a02910d9cc3f9ad2a6a12b4f2129de6b09c707e9bd8106f2fb28a6579e464edc?s=30&#038;d=identicon&#038;r=g' srcset='https://secure.gravatar.com/avatar/a02910d9cc3f9ad2a6a12b4f2129de6b09c707e9bd8106f2fb28a6579e464edc?s=60&#038;d=identicon&#038;r=g 2x' class='avatar avatar-30 photo' height='30' width='30' loading='lazy' decoding='async'/>						</a>
+						<a href="https://www.fragmentoscaos.eu/author/fgoncalves/" rel="author">fgoncalves</a>	
+					</span>
+					
+						
+	<div class="post-share">
+
+		
+		
+		
+		
+				<a class="linkedin-share" target="_blank" href="http://www.linkedin.com/shareArticle?url=https://www.fragmentoscaos.eu/2026/12/09/kvmmanager-administracao-servidores-virtuais-kvm-no-bolso/&#038;title=KvmManager%20—%20Um%20centro%20de%20administração%20de%20servidores%20virtuais%20KVM%20no%20bolso">
+			<i class="fa-brands fa-linkedin"></i>
+		</a>
+		
+		
+		
+	</div>
+						
+				</footer>
+
+				<!-- Related Posts -->
+				
+			</article>
+		
+			</li><li>			<article id="post-270820263955" class="blog-post post-270820263955 post type-post status-publish format-standard has-post-thumbnail hentry category-cronicas tag-corrupcao tag-democracia tag-dinheiro-publico tag-fundos-europeus tag-justica tag-portugal tag-transparencia">
+				
+				<div class="post-media">
+					<a href="https://www.fragmentoscaos.eu/2026/12/08/o-preco-da-impunidade-50-anos-corrupcao-portugal/"></a>
+					<img width="1140" height="642" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_00000000725082109b72305bcbfce01b-1140x642.png" class="attachment-ashe-full-thumbnail size-ashe-full-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_00000000725082109b72305bcbfce01b-1140x642.png 1140w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_00000000725082109b72305bcbfce01b-300x169.png 300w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_00000000725082109b72305bcbfce01b-1024x576.png 1024w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_00000000725082109b72305bcbfce01b-768x432.png 768w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_00000000725082109b72305bcbfce01b-1536x864.png 1536w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/file_00000000725082109b72305bcbfce01b.png 1672w" sizes="auto, (max-width: 1140px) 100vw, 1140px" />				</div>
+
+				<header class="post-header">
+
+			 		<div class="post-categories"><a href="https://www.fragmentoscaos.eu/category/cronicas/" rel="category tag">Crónicas</a> </div>
+										<h2 class="post-title">
+						<a href="https://www.fragmentoscaos.eu/2026/12/08/o-preco-da-impunidade-50-anos-corrupcao-portugal/">O preço da impunidade — 50 anos de corrupção, fraude e dinheiros públicos em Portugal</a>
+					</h2>
+					
+										<div class="post-meta clear-fix">
+
+													<span class="post-date">8 de Dezembro, 2026</span>
+												
+						<span class="meta-sep">/</span>
+						
+						<span class="post-comments">Comentários fechados<span class="screen-reader-text"> em O preço da impunidade — 50 anos de corrupção, fraude e dinheiros públicos em Portugal</span></span>
+					</div>
+					
+				</header>
+
+				
+				<div class="post-content">
+					<p>1976–2026: uma crónica documental sobre corrupção, fraude, fiscalização financeira, justiça e o custo coletivo da perda de integridade pública.</p>				</div>
+
+				
+				<div class="read-more">
+					<a href="https://www.fragmentoscaos.eu/2026/12/08/o-preco-da-impunidade-50-anos-corrupcao-portugal/">ler mais</a>
+				</div>
+				
+				<footer class="post-footer">
+
+										<span class="post-author">
+						<a href="https://www.fragmentoscaos.eu/author/fgoncalves/">
+							<img alt='' src='https://secure.gravatar.com/avatar/a02910d9cc3f9ad2a6a12b4f2129de6b09c707e9bd8106f2fb28a6579e464edc?s=30&#038;d=identicon&#038;r=g' srcset='https://secure.gravatar.com/avatar/a02910d9cc3f9ad2a6a12b4f2129de6b09c707e9bd8106f2fb28a6579e464edc?s=60&#038;d=identicon&#038;r=g 2x' class='avatar avatar-30 photo' height='30' width='30' loading='lazy' decoding='async'/>						</a>
+						<a href="https://www.fragmentoscaos.eu/author/fgoncalves/" rel="author">fgoncalves</a>	
+					</span>
+					
+						
+	<div class="post-share">
+
+		
+		
+		
+		
+				<a class="linkedin-share" target="_blank" href="http://www.linkedin.com/shareArticle?url=https://www.fragmentoscaos.eu/2026/12/08/o-preco-da-impunidade-50-anos-corrupcao-portugal/&#038;title=O%20preço%20da%20impunidade%20—%2050%20anos%20de%20corrupção,%20fraude%20e%20dinheiros%20públicos%20em%20Portugal">
+			<i class="fa-brands fa-linkedin"></i>
+		</a>
+		
+		
+		
+	</div>
+						
+				</footer>
+
+				<!-- Related Posts -->
+				
+			<div class="related-posts">
+				<h3>Também poderá gostar</h3>
+
+				
+					<section>
+						<a href="https://www.fragmentoscaos.eu/2026/07/29/luis-neves-e-o-regime-do-silencio-protegido/"><img width="500" height="330" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/08/file_0000000093e48246af27612e2cdcac5a-500x330.png" class="attachment-ashe-grid-thumbnail size-ashe-grid-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" /></a>
+						<h4><a href="https://www.fragmentoscaos.eu/2026/07/29/luis-neves-e-o-regime-do-silencio-protegido/">Luís Neves e o Regime do Silêncio Protegido</a></h4>
+						<span class="related-post-date">29 de Julho, 2026</span>
+					</section>
+
+				
+					<section>
+						<a href="https://www.fragmentoscaos.eu/2026/09/26/a-democracia-no-papel/"><img width="500" height="330" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/09/file_00000000733881f4b9417fc3c9183c75-500x330.png" class="attachment-ashe-grid-thumbnail size-ashe-grid-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" /></a>
+						<h4><a href="https://www.fragmentoscaos.eu/2026/09/26/a-democracia-no-papel/">Portugal &#8211; A Democracia no Papel</a></h4>
+						<span class="related-post-date">26 de Setembro, 2026</span>
+					</section>
+
+				
+					<section>
+						<a href="https://www.fragmentoscaos.eu/2026/08/25/portugal-carruagens-usadas-para-o-povo-comboio-hotel-para-os-ricos/"><img width="500" height="330" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/08/file_00000000adac824396e9810437f13e04-500x330.png" class="attachment-ashe-grid-thumbnail size-ashe-grid-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" /></a>
+						<h4><a href="https://www.fragmentoscaos.eu/2026/08/25/portugal-carruagens-usadas-para-o-povo-comboio-hotel-para-os-ricos/">Portugal: Carruagens Usadas para o Povo, Comboio-Hotel para os Ricos</a></h4>
+						<span class="related-post-date">25 de Agosto, 2026</span>
+					</section>
+
+				
+				<div class="clear-fix"></div>
+			</div>
+
+			
+			</article>
+		
+			</li><li>			<article id="post-90007" class="blog-post post-90007 post type-post status-publish format-standard has-post-thumbnail hentry category-android category-ferramentas category-softelabs tag-administracao-de-sistemas tag-android tag-kotlin tag-linux tag-privacidade tag-sftp tag-softremoto tag-ssh">
+				
+				<div class="post-media">
+					<a href="https://www.fragmentoscaos.eu/2026/12/08/softremoto-servidor-linux-no-telemovel-ssh-sftp-consola/"></a>
+					<img width="1140" height="599" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/softremoto-destaque-1140x599.jpg" class="attachment-ashe-full-thumbnail size-ashe-full-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/softremoto-destaque-1140x599.jpg 1140w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/softremoto-destaque-300x158.jpg 300w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/softremoto-destaque-1024x538.jpg 1024w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/softremoto-destaque-768x403.jpg 768w, https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/softremoto-destaque.jpg 1200w" sizes="auto, (max-width: 1140px) 100vw, 1140px" />				</div>
+
+				<header class="post-header">
+
+			 		<div class="post-categories"><a href="https://www.fragmentoscaos.eu/category/android/" rel="category tag">Android</a>,&nbsp;&nbsp;<a href="https://www.fragmentoscaos.eu/category/ferramentas/" rel="category tag">Ferramentas</a>,&nbsp;&nbsp;<a href="https://www.fragmentoscaos.eu/category/softelabs/" rel="category tag">SofteLabs</a> </div>
+										<h2 class="post-title">
+						<a href="https://www.fragmentoscaos.eu/2026/12/08/softremoto-servidor-linux-no-telemovel-ssh-sftp-consola/">SoftRemoto: as pastas, o editor e a consola de um servidor Linux no telemóvel</a>
+					</h2>
+					
+										<div class="post-meta clear-fix">
+
+													<span class="post-date">8 de Dezembro, 2026</span>
+												
+						<span class="meta-sep">/</span>
+						
+						<a href="https://www.fragmentoscaos.eu/2026/12/08/softremoto-servidor-linux-no-telemovel-ssh-sftp-consola/#respond" class="post-comments" >0 comentários</a>
+					</div>
+					
+				</header>
+
+				
+				<div class="post-content">
+					<p>O SoftRemoto abre as pastas de um servidor Linux no Android: SFTP, editor remoto, consola com a resposta em baixo e sudo sem expor a palavra-passe. Como funciona por dentro e os limites, ditos às claras.</p>				</div>
+
+				
+				<div class="read-more">
+					<a href="https://www.fragmentoscaos.eu/2026/12/08/softremoto-servidor-linux-no-telemovel-ssh-sftp-consola/">ler mais</a>
+				</div>
+				
+				<footer class="post-footer">
+
+										<span class="post-author">
+						<a href="https://www.fragmentoscaos.eu/author/fgoncalves/">
+							<img alt='' src='https://secure.gravatar.com/avatar/a02910d9cc3f9ad2a6a12b4f2129de6b09c707e9bd8106f2fb28a6579e464edc?s=30&#038;d=identicon&#038;r=g' srcset='https://secure.gravatar.com/avatar/a02910d9cc3f9ad2a6a12b4f2129de6b09c707e9bd8106f2fb28a6579e464edc?s=60&#038;d=identicon&#038;r=g 2x' class='avatar avatar-30 photo' height='30' width='30' loading='lazy' decoding='async'/>						</a>
+						<a href="https://www.fragmentoscaos.eu/author/fgoncalves/" rel="author">fgoncalves</a>	
+					</span>
+					
+						
+	<div class="post-share">
+
+		
+		
+		
+		
+				<a class="linkedin-share" target="_blank" href="http://www.linkedin.com/shareArticle?url=https://www.fragmentoscaos.eu/2026/12/08/softremoto-servidor-linux-no-telemovel-ssh-sftp-consola/&#038;title=SoftRemoto:%20as%20pastas,%20o%20editor%20e%20a%20consola%20de%20um%20servidor%20Linux%20no%20telemóvel">
+			<i class="fa-brands fa-linkedin"></i>
+		</a>
+		
+		
+		
+	</div>
+						
+				</footer>
+
+				<!-- Related Posts -->
+				
+			<div class="related-posts">
+				<h3>Também poderá gostar</h3>
+
+				
+					<section>
+						<a href="https://www.fragmentoscaos.eu/2026/11/30/softcorreio-servidor-email-python-app-android/"><img width="500" height="330" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/11/softcorreio-destaque-500x330.jpg" class="attachment-ashe-grid-thumbnail size-ashe-grid-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" /></a>
+						<h4><a href="https://www.fragmentoscaos.eu/2026/11/30/softcorreio-servidor-email-python-app-android/">SoftCorreio: um servidor de email em Python e uma app Android para o ler</a></h4>
+						<span class="related-post-date">30 de Novembro, 2026</span>
+					</section>
+
+				
+					<section>
+						<a href="https://www.fragmentoscaos.eu/2026/11/27/softbancada-bancada-ferramentas-programadores-android/"><img width="500" height="330" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/11/softbancada-ilustracao-500x330.jpg" class="attachment-ashe-grid-thumbnail size-ashe-grid-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" /></a>
+						<h4><a href="https://www.fragmentoscaos.eu/2026/11/27/softbancada-bancada-ferramentas-programadores-android/">SoftBancada: uma bancada de ferramentas para programadores, toda no telemóvel</a></h4>
+						<span class="related-post-date">27 de Novembro, 2026</span>
+					</section>
+
+				
+					<section>
+						<a href="https://www.fragmentoscaos.eu/2026/11/30/vectorpad-s-pen-rascunhos-diagramas-tabelas-android/"><img width="500" height="330" src="https://www.fragmentoscaos.eu/wp-content/uploads/2026/12/vectorpad-destaque-500x330.jpg" class="attachment-ashe-grid-thumbnail size-ashe-grid-thumbnail wp-post-image" alt="" decoding="async" loading="lazy" /></a>
+						<h4><a href="https://www.fragmentoscaos.eu/2026/11/30/vectorpad-s-pen-rascunhos-diagramas-tabelas-android/">VectorPad: rascunhos da S Pen que viram diagramas, tabelas e tarefas</a></h4>
+						<span class="related-post-date">30 de Novembro, 2026</span>
+					</section>
+
+				
+				<div class="clear-fix"></div>
+			</div>
+
+			
+			</article>
+		
+			</li></ul>
+	
+<nav class="blog-pagination clear-fix default" data-max-pages="372" data-loading="A carregar..." >
+
+<div class="previous-page"><a href="https://www.fragmentoscaos.eu/page/2/" ><i class="fa-solid fa-arrow-left-long"></i>&nbsp;Artigos mais antigos</a></div>
+</nav>
+</div><!-- .main-container -->
+<div class="sidebar-right-wrap">
+	<aside class="sidebar-right">
+		<div id="block-2" class="ashe-widget widget_block widget_search"><form role="search" method="get" action="https://www.fragmentoscaos.eu/" class="wp-block-search__button-outside wp-block-search__text-button wp-block-search" ><label class="wp-block-search__label" for="wp-block-search__input-1" >Pesquisar</label><div class="wp-block-search__inside-wrapper" ><input class="wp-block-search__input" id="wp-block-search__input-1" placeholder="" value="" type="search" name="s" required /><button aria-label="Pesquisar" class="wp-block-search__button wp-element-button" type="submit" >Pesquisar</button></div></form></div>
+		<div id="recent-posts-2" class="ashe-widget widget_recent_entries">
+		<div class="widget-title"><h2>Artigos recentes</h2></div>
+		<ul>
+											<li>
+					<a href="https://www.fragmentoscaos.eu/2026/12/11/portugal-o-pais-que-comemora-o-futuro/">Portugal — O país que comemora o futuro sem conseguir construir o presente</a>
+									</li>
+											<li>
+					<a href="https://www.fragmentoscaos.eu/2026/12/11/peter-drucker-estado-portugal-governacao-resultados/">O Estado que confunde movimento com progresso — Peter Drucker e a arte de governar Portugal</a>
+									</li>
+											<li>
+					<a href="https://www.fragmentoscaos.eu/2026/12/11/portugal-e-o-comboio-do-progresso-o-aviso-de-2012/">Portugal e o comboio do progresso: o aviso de 2012 que continua à espera de resposta</a>
+									</li>
+											<li>
+					<a href="https://www.fragmentoscaos.eu/2026/12/11/apresentacao-livro-o-preco-da-impunidade/">O Preço da Impunidade — um livro para que cinquenta anos não desapareçam na bruma da História</a>
+									</li>
+											<li>
+					<a href="https://www.fragmentoscaos.eu/2026/12/10/ladrilho-ia-local-no-telemovel-litert-lm/">Ladrilho: IA local no telemóvel, sem internet, com saúde e azulejos para aprender</a>
+									</li>
+					</ul>
+
+		</div><div id="block-3" class="ashe-widget widget_block"><div class="wp-block-group"><div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow"><h2 class="wp-block-heading">Artigos recentes</h2><ul class="wp-block-latest-posts__list wp-block-latest-posts is-layout-flow wp-block-latest-posts-is-layout-flow"><li><a class="wp-block-latest-posts__post-title" href="https://www.fragmentoscaos.eu/2026/12/11/portugal-o-pais-que-comemora-o-futuro/">Portugal — O país que comemora o futuro sem conseguir construir o presente</a></li>
+<li><a class="wp-block-latest-posts__post-title" href="https://www.fragmentoscaos.eu/2026/12/11/peter-drucker-estado-portugal-governacao-resultados/">O Estado que confunde movimento com progresso — Peter Drucker e a arte de governar Portugal</a></li>
+<li><a class="wp-block-latest-posts__post-title" href="https://www.fragmentoscaos.eu/2026/12/11/portugal-e-o-comboio-do-progresso-o-aviso-de-2012/">Portugal e o comboio do progresso: o aviso de 2012 que continua à espera de resposta</a></li>
+<li><a class="wp-block-latest-posts__post-title" href="https://www.fragmentoscaos.eu/2026/12/11/apresentacao-livro-o-preco-da-impunidade/">O Preço da Impunidade — um livro para que cinquenta anos não desapareçam na bruma da História</a></li>
+<li><a class="wp-block-latest-posts__post-title" href="https://www.fragmentoscaos.eu/2026/12/10/ladrilho-ia-local-no-telemovel-litert-lm/">Ladrilho: IA local no telemóvel, sem internet, com saúde e azulejos para aprender</a></li>
+</ul></div></div></div><div id="block-5" class="ashe-widget widget_block"><div class="wp-block-group"><div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow"><h2 class="wp-block-heading">Arquivo</h2><ul class="wp-block-archives-list wp-block-archives">	<li><a href='https://www.fragmentoscaos.eu/2026/12/'>Dezembro 2026</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2026/11/'>Novembro 2026</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2026/10/'>Outubro 2026</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2026/09/'>Setembro 2026</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2026/08/'>Agosto 2026</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2026/07/'>Julho 2026</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2026/06/'>Junho 2026</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2026/05/'>Maio 2026</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2026/04/'>Abril 2026</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2026/03/'>Março 2026</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2026/02/'>Fevereiro 2026</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2026/01/'>Janeiro 2026</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2025/12/'>Dezembro 2025</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2025/11/'>Novembro 2025</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2025/10/'>Outubro 2025</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2025/09/'>Setembro 2025</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2025/08/'>Agosto 2025</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2025/07/'>Julho 2025</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2025/06/'>Junho 2025</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2025/05/'>Maio 2025</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2025/04/'>Abril 2025</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2025/03/'>Março 2025</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2025/02/'>Fevereiro 2025</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2025/01/'>Janeiro 2025</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2016/09/'>Setembro 2016</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2014/09/'>Setembro 2014</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2014/04/'>Abril 2014</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2013/12/'>Dezembro 2013</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2013/11/'>Novembro 2013</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2012/09/'>Setembro 2012</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2011/09/'>Setembro 2011</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2009/12/'>Dezembro 2009</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2009/10/'>Outubro 2009</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2009/09/'>Setembro 2009</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2009/07/'>Julho 2009</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2009/02/'>Fevereiro 2009</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2009/01/'>Janeiro 2009</a></li>
+	<li><a href='https://www.fragmentoscaos.eu/2007/02/'>Fevereiro 2007</a></li>
+</ul></div></div></div>
+		<div id="recent-posts-3" class="ashe-widget widget_recent_entries">
+		<div class="widget-title"><h2>Artigos recentes</h2></div>
+		<ul>
+											<li>
+					<a href="https://www.fragmentoscaos.eu/2026/12/11/portugal-o-pais-que-comemora-o-futuro/">Portugal — O país que comemora o futuro sem conseguir construir o presente</a>
+									</li>
+											<li>
+					<a href="https://www.fragmentoscaos.eu/2026/12/11/peter-drucker-estado-portugal-governacao-resultados/">O Estado que confunde movimento com progresso — Peter Drucker e a arte de governar Portugal</a>
+									</li>
+											<li>
+					<a href="https://www.fragmentoscaos.eu/2026/12/11/portugal-e-o-comboio-do-progresso-o-aviso-de-2012/">Portugal e o comboio do progresso: o aviso de 2012 que continua à espera de resposta</a>
+									</li>
+											<li>
+					<a href="https://www.fragmentoscaos.eu/2026/12/11/apresentacao-livro-o-preco-da-impunidade/">O Preço da Impunidade — um livro para que cinquenta anos não desapareçam na bruma da História</a>
+									</li>
+											<li>
+					<a href="https://www.fragmentoscaos.eu/2026/12/10/ladrilho-ia-local-no-telemovel-litert-lm/">Ladrilho: IA local no telemóvel, sem internet, com saúde e azulejos para aprender</a>
+									</li>
+					</ul>
+
+		</div><div id="block-4" class="ashe-widget widget_block"><div class="wp-block-group"><div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow"><h2 class="wp-block-heading">Comentários recentes</h2><ol class="wp-block-latest-comments"><li class="wp-block-latest-comments__comment"><article><footer class="wp-block-latest-comments__comment-meta"><a class="wp-block-latest-comments__comment-author" href="https://everygenai.pro">Amara Vasquez</a> em <a class="wp-block-latest-comments__comment-link" href="https://www.fragmentoscaos.eu/2026/09/17/portugal-republica-da-memoria-curta/#comment-409">Portugal, República da Memória Curta</a></footer></article></li><li class="wp-block-latest-comments__comment"><article><footer class="wp-block-latest-comments__comment-meta"><a class="wp-block-latest-comments__comment-author" href="https://everygenai.pro">Paula Delgado</a> em <a class="wp-block-latest-comments__comment-link" href="https://www.fragmentoscaos.eu/2026/09/17/o-melhor-director-de-campanha-de-andre-ventura-chama-se-incompetencia-do-sistema/#comment-408">O melhor director de campanha de André Ventura chama-se incompetência do sistema</a></footer></article></li><li class="wp-block-latest-comments__comment"><article><footer class="wp-block-latest-comments__comment-meta"><a class="wp-block-latest-comments__comment-author" href="https://glbtostl.pro">Ximena Underwood</a> em <a class="wp-block-latest-comments__comment-link" href="https://www.fragmentoscaos.eu/2026/09/17/portugal-republica-da-memoria-curta/#comment-407">Portugal, República da Memória Curta</a></footer></article></li><li class="wp-block-latest-comments__comment"><article><footer class="wp-block-latest-comments__comment-meta"><a class="wp-block-latest-comments__comment-author" href="https://glbtostl.pro">Ximena Bennett</a> em <a class="wp-block-latest-comments__comment-link" href="https://www.fragmentoscaos.eu/2026/09/17/o-melhor-director-de-campanha-de-andre-ventura-chama-se-incompetencia-do-sistema/#comment-405">O melhor director de campanha de André Ventura chama-se incompetência do sistema</a></footer></article></li><li class="wp-block-latest-comments__comment"><article><footer class="wp-block-latest-comments__comment-meta"><a class="wp-block-latest-comments__comment-author" href="https://okara.info">Ximena Underwood</a> em <a class="wp-block-latest-comments__comment-link" href="https://www.fragmentoscaos.eu/2026/09/17/a-democracia-da-brasa/#comment-404">A democracia da brasa</a></footer></article></li></ol></div></div></div><div id="block-6" class="ashe-widget widget_block"><div class="wp-block-group"><div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow"><h2 class="wp-block-heading">Categorias</h2><ul class="wp-block-categories-list wp-block-categories-taxonomy-category wp-block-categories">	<li class="cat-item cat-item-1882"><a href="https://www.fragmentoscaos.eu/category/acessibilidade/">Acessibilidade</a>
+</li>
+	<li class="cat-item cat-item-838"><a href="https://www.fragmentoscaos.eu/category/administracao-publica/">Administração Pública</a>
+</li>
+	<li class="cat-item cat-item-1033"><a href="https://www.fragmentoscaos.eu/category/agricultura/">Agricultura</a>
+</li>
+	<li class="cat-item cat-item-809"><a href="https://www.fragmentoscaos.eu/category/ambiente/">Ambiente</a>
+</li>
+	<li class="cat-item cat-item-1881"><a href="https://www.fragmentoscaos.eu/category/android/">Android</a>
+</li>
+	<li class="cat-item cat-item-5"><a href="https://www.fragmentoscaos.eu/category/colaboracao-partilha-open-source-criatividade-inovacao-desktop-aplicacoes-web/">Aplicações-Web</a>
+</li>
+	<li class="cat-item cat-item-1418"><a href="https://www.fragmentoscaos.eu/category/arqueologia/">Arqueologia</a>
+</li>
+	<li class="cat-item cat-item-59"><a href="https://www.fragmentoscaos.eu/category/artificial-intelligence/">Artificial Intelligence</a>
+</li>
+	<li class="cat-item cat-item-933"><a href="https://www.fragmentoscaos.eu/category/artigos/">Artigos</a>
+</li>
+	<li class="cat-item cat-item-284"><a href="https://www.fragmentoscaos.eu/category/assalto-a-coisa-publica/">Assalto a &quot;coisa pública&quot;</a>
+</li>
+	<li class="cat-item cat-item-1013"><a href="https://www.fragmentoscaos.eu/category/astronomia/">Astronomia</a>
+</li>
+	<li class="cat-item cat-item-266"><a href="https://www.fragmentoscaos.eu/category/banalidade-do-mal-extremo/">Banalidade do mal extremo</a>
+</li>
+	<li class="cat-item cat-item-1165"><a href="https://www.fragmentoscaos.eu/category/banca/">Banca</a>
+</li>
+	<li class="cat-item cat-item-281"><a href="https://www.fragmentoscaos.eu/category/biologia-e-biotecnologia/">Biologia e biotecnologia</a>
+</li>
+	<li class="cat-item cat-item-199"><a href="https://www.fragmentoscaos.eu/category/burocracia/">Burocracia</a>
+</li>
+	<li class="cat-item cat-item-830"><a href="https://www.fragmentoscaos.eu/category/cartoons/">Cartoons</a>
+</li>
+	<li class="cat-item cat-item-1109"><a href="https://www.fragmentoscaos.eu/category/chronicles/">Chronicles</a>
+</li>
+	<li class="cat-item cat-item-1846"><a href="https://www.fragmentoscaos.eu/category/ciberseguranca/">Cibersegurança</a>
+</li>
+	<li class="cat-item cat-item-255"><a href="https://www.fragmentoscaos.eu/category/cidadania/">Cidadania</a>
+</li>
+	<li class="cat-item cat-item-747"><a href="https://www.fragmentoscaos.eu/category/cidadania-digital/">Cidadania Digital</a>
+</li>
+	<li class="cat-item cat-item-1741"><a href="https://www.fragmentoscaos.eu/category/cidadania-e-democracia/">Cidadania e Democracia</a>
+</li>
+	<li class="cat-item cat-item-62"><a href="https://www.fragmentoscaos.eu/category/ciencia/">Ciência</a>
+</li>
+	<li class="cat-item cat-item-576"><a href="https://www.fragmentoscaos.eu/category/ciencia-e-tecnologia/">Ciência e Tecnologia</a>
+</li>
+	<li class="cat-item cat-item-14"><a href="https://www.fragmentoscaos.eu/category/cloud-computing/">cloud-computing</a>
+</li>
+	<li class="cat-item cat-item-4"><a href="https://www.fragmentoscaos.eu/category/colaboracao/">Colaboração</a>
+</li>
+	<li class="cat-item cat-item-23"><a href="https://www.fragmentoscaos.eu/category/collective-intelligence/">Collective Intelligence</a>
+</li>
+	<li class="cat-item cat-item-1153"><a href="https://www.fragmentoscaos.eu/category/columns/">Columns</a>
+</li>
+	<li class="cat-item cat-item-28"><a href="https://www.fragmentoscaos.eu/category/web-colaborativa/">Computação Quântica</a>
+</li>
+	<li class="cat-item cat-item-1876"><a href="https://www.fragmentoscaos.eu/category/comunicacao-social/">Comunicação Social</a>
+</li>
+	<li class="cat-item cat-item-27"><a href="https://www.fragmentoscaos.eu/category/conferencia-web/">Conferência-Web</a>
+</li>
+	<li class="cat-item cat-item-143"><a href="https://www.fragmentoscaos.eu/category/corrupcao/">Corrupção</a>
+</li>
+	<li class="cat-item cat-item-265"><a href="https://www.fragmentoscaos.eu/category/crime-organizado/">Crime Organizado</a>
+</li>
+	<li class="cat-item cat-item-819"><a href="https://www.fragmentoscaos.eu/category/cronica/">Crónica</a>
+</li>
+	<li class="cat-item cat-item-314"><a href="https://www.fragmentoscaos.eu/category/cronicas/">Crónicas</a>
+</li>
+	<li class="cat-item cat-item-1755"><a href="https://www.fragmentoscaos.eu/category/cr-nicas/">Crónicas</a>
+</li>
+	<li class="cat-item cat-item-1023"><a href="https://www.fragmentoscaos.eu/category/cronicas-civicas/">Crónicas Cívicas</a>
+</li>
+	<li class="cat-item cat-item-378"><a href="https://www.fragmentoscaos.eu/category/cronicas-do-caos/">Crónicas do Caos</a>
+</li>
+	<li class="cat-item cat-item-681"><a href="https://www.fragmentoscaos.eu/category/cronicas-do-pais/">Crónicas do País</a>
+</li>
+	<li class="cat-item cat-item-489"><a href="https://www.fragmentoscaos.eu/category/cronicas-filosoficas/">Crónicas Filosóficas</a>
+</li>
+	<li class="cat-item cat-item-347"><a href="https://www.fragmentoscaos.eu/category/cronicas-internacionais/">Crónicas Internacionais</a>
+</li>
+	<li class="cat-item cat-item-353"><a href="https://www.fragmentoscaos.eu/category/cronicas-politicas/">Crónicas Políticas</a>
+</li>
+	<li class="cat-item cat-item-840"><a href="https://www.fragmentoscaos.eu/category/cultura/">Cultura</a>
+</li>
+	<li class="cat-item cat-item-257"><a href="https://www.fragmentoscaos.eu/category/cultura-empresarial/">Cultura empresarial</a>
+</li>
+	<li class="cat-item cat-item-771"><a href="https://www.fragmentoscaos.eu/category/defesa/">Defesa</a>
+</li>
+	<li class="cat-item cat-item-57"><a href="https://www.fragmentoscaos.eu/category/democracia/">Democracia Directa</a>
+</li>
+	<li class="cat-item cat-item-1"><a href="https://www.fragmentoscaos.eu/category/sem-categoria/">Democracia e Sociedade</a>
+</li>
+	<li class="cat-item cat-item-697"><a href="https://www.fragmentoscaos.eu/category/democracia-e-sociedade/">Democracia e Sociedade</a>
+</li>
+	<li class="cat-item cat-item-694"><a href="https://www.fragmentoscaos.eu/category/democracia-e-transparencia/">Democracia e Transparência</a>
+</li>
+	<li class="cat-item cat-item-1202"><a href="https://www.fragmentoscaos.eu/category/democracy/">Democracy</a>
+</li>
+	<li class="cat-item cat-item-1797"><a href="https://www.fragmentoscaos.eu/category/desigualdade-social/">Desigualdade social</a>
+</li>
+	<li class="cat-item cat-item-61"><a href="https://www.fragmentoscaos.eu/category/diplomacia/">Diplomacia</a>
+</li>
+	<li class="cat-item cat-item-1721"><a href="https://www.fragmentoscaos.eu/category/direitos-humanos/">Direitos Humanos</a>
+</li>
+	<li class="cat-item cat-item-299"><a href="https://www.fragmentoscaos.eu/category/dissolucao-do-eu/">Dissolução do &quot;eu&quot;</a>
+</li>
+	<li class="cat-item cat-item-24"><a href="https://www.fragmentoscaos.eu/category/document-management/">Document Management</a>
+</li>
+	<li class="cat-item cat-item-253"><a href="https://www.fragmentoscaos.eu/category/domesticacao-mentes/">Domesticação mentes</a>
+</li>
+	<li class="cat-item cat-item-358"><a href="https://www.fragmentoscaos.eu/category/economia/">Economia</a>
+</li>
+	<li class="cat-item cat-item-603"><a href="https://www.fragmentoscaos.eu/category/economia-e-inovacao/">Economia e Inovação</a>
+</li>
+	<li class="cat-item cat-item-1715"><a href="https://www.fragmentoscaos.eu/category/economia-e-politica/">Economia e Política</a>
+</li>
+	<li class="cat-item cat-item-325"><a href="https://www.fragmentoscaos.eu/category/economia-e-sociedade/">Economia e Sociedade</a>
+</li>
+	<li class="cat-item cat-item-860"><a href="https://www.fragmentoscaos.eu/category/economia-e-tecnologia/">Economia e Tecnologia</a>
+</li>
+	<li class="cat-item cat-item-282"><a href="https://www.fragmentoscaos.eu/category/economia-mundial/">Economia Mundial</a>
+</li>
+	<li class="cat-item cat-item-1111"><a href="https://www.fragmentoscaos.eu/category/economy/">Economy</a>
+</li>
+	<li class="cat-item cat-item-658"><a href="https://www.fragmentoscaos.eu/category/editorial/">Editorial</a>
+</li>
+	<li class="cat-item cat-item-435"><a href="https://www.fragmentoscaos.eu/category/educacao/">Educação</a>
+</li>
+	<li class="cat-item cat-item-41"><a href="https://www.fragmentoscaos.eu/category/elearning/">eLearning</a>
+</li>
+	<li class="cat-item cat-item-297"><a href="https://www.fragmentoscaos.eu/category/elites-pateticas/">Elites patéticas</a>
+</li>
+	<li class="cat-item cat-item-1134"><a href="https://www.fragmentoscaos.eu/category/empresas/">Empresas</a>
+</li>
+	<li class="cat-item cat-item-575"><a href="https://www.fragmentoscaos.eu/category/energia-e-ambiente/">Energia e Ambiente</a>
+</li>
+	<li class="cat-item cat-item-1934"><a href="https://www.fragmentoscaos.eu/category/engenharia-de-sistemas/">Engenharia de Sistemas</a>
+</li>
+	<li class="cat-item cat-item-290"><a href="https://www.fragmentoscaos.eu/category/ensaios/">Ensaios</a>
+</li>
+	<li class="cat-item cat-item-269"><a href="https://www.fragmentoscaos.eu/category/ensino-3-0/">Ensino 3.0</a>
+</li>
+	<li class="cat-item cat-item-456"><a href="https://www.fragmentoscaos.eu/category/ensino-superior/">Ensino Superior</a>
+</li>
+	<li class="cat-item cat-item-18"><a href="https://www.fragmentoscaos.eu/category/escritorio/">Escritório</a>
+</li>
+	<li class="cat-item cat-item-930"><a href="https://www.fragmentoscaos.eu/category/estado/">Estado</a>
+</li>
+	<li class="cat-item cat-item-428"><a href="https://www.fragmentoscaos.eu/category/estado-da-nacao/">Estado da Nação</a>
+</li>
+	<li class="cat-item cat-item-420"><a href="https://www.fragmentoscaos.eu/category/estado-de-direito/">Estado de Direito</a>
+</li>
+	<li class="cat-item cat-item-1553"><a href="https://www.fragmentoscaos.eu/category/estrategia/">Estratégia</a>
+</li>
+	<li class="cat-item cat-item-1568"><a href="https://www.fragmentoscaos.eu/category/estudos/">Estudos</a>
+</li>
+	<li class="cat-item cat-item-1771"><a href="https://www.fragmentoscaos.eu/category/etica/">Ética</a>
+</li>
+	<li class="cat-item cat-item-1668"><a href="https://www.fragmentoscaos.eu/category/etica-e-sociedade/">Ética e Sociedade</a>
+</li>
+	<li class="cat-item cat-item-978"><a href="https://www.fragmentoscaos.eu/category/europa/">Europa</a>
+</li>
+	<li class="cat-item cat-item-1118"><a href="https://www.fragmentoscaos.eu/category/europe/">Europe</a>
+</li>
+	<li class="cat-item cat-item-1484"><a href="https://www.fragmentoscaos.eu/category/fc-chronic-news/">FC-Chronic-News</a>
+</li>
+	<li class="cat-item cat-item-178"><a href="https://www.fragmentoscaos.eu/category/fe-e-esperanca/">Fé e esperança</a>
+</li>
+	<li class="cat-item cat-item-1892"><a href="https://www.fragmentoscaos.eu/category/ferramentas/">Ferramentas</a>
+</li>
+	<li class="cat-item cat-item-825"><a href="https://www.fragmentoscaos.eu/category/ferrovia/">Ferrovia</a>
+</li>
+	<li class="cat-item cat-item-123"><a href="https://www.fragmentoscaos.eu/category/ficcao/">Ficção</a>
+</li>
+	<li class="cat-item cat-item-37"><a href="https://www.fragmentoscaos.eu/category/ficcao-cientifica/">ficção científica</a>
+</li>
+	<li class="cat-item cat-item-533"><a href="https://www.fragmentoscaos.eu/category/ficcao-politica/">Ficção política</a>
+</li>
+	<li class="cat-item cat-item-52"><a href="https://www.fragmentoscaos.eu/category/filosofia/">Filosofia</a>
+</li>
+	<li class="cat-item cat-item-910"><a href="https://www.fragmentoscaos.eu/category/filosofia-e-inteligencia-artificial/">Filosofia e Inteligência Artificial</a>
+</li>
+	<li class="cat-item cat-item-610"><a href="https://www.fragmentoscaos.eu/category/filosofia-e-sociedade/">Filosofia e Sociedade</a>
+</li>
+	<li class="cat-item cat-item-906"><a href="https://www.fragmentoscaos.eu/category/filosofia-e-tecnologia/">Filosofia e Tecnologia</a>
+</li>
+	<li class="cat-item cat-item-520"><a href="https://www.fragmentoscaos.eu/category/filosofia-politica/">Filosofia Política</a>
+</li>
+	<li class="cat-item cat-item-1105"><a href="https://www.fragmentoscaos.eu/category/financas-publicas/">Finanças Públicas</a>
+</li>
+	<li class="cat-item cat-item-1720"><a href="https://www.fragmentoscaos.eu/category/fiscalidade/">Fiscalidade</a>
+</li>
+	<li class="cat-item cat-item-272"><a href="https://www.fragmentoscaos.eu/category/fragmentos-do-caos/">Fragmentos de Caos</a>
+</li>
+	<li class="cat-item cat-item-1449"><a href="https://www.fragmentoscaos.eu/category/fundos-europeus/">Fundos Europeus</a>
+</li>
+	<li class="cat-item cat-item-1657"><a href="https://www.fragmentoscaos.eu/category/futebol/">Futebol</a>
+</li>
+	<li class="cat-item cat-item-1351"><a href="https://www.fragmentoscaos.eu/category/futuro/">Futuro</a>
+</li>
+	<li class="cat-item cat-item-764"><a href="https://www.fragmentoscaos.eu/category/geopolitica/">Geopolítica</a>
+</li>
+	<li class="cat-item cat-item-1401"><a href="https://www.fragmentoscaos.eu/category/geopolitics/">Geopolitics</a>
+</li>
+	<li class="cat-item cat-item-1427"><a href="https://www.fragmentoscaos.eu/category/gestao/">Gestão</a>
+</li>
+	<li class="cat-item cat-item-1837"><a href="https://www.fragmentoscaos.eu/category/gestao-e-inovacao/">Gestão e Inovação</a>
+</li>
+	<li class="cat-item cat-item-32"><a href="https://www.fragmentoscaos.eu/category/gestao-conteudos/">Gestão-Conteúdos</a>
+</li>
+	<li class="cat-item cat-item-36"><a href="https://www.fragmentoscaos.eu/category/grid-computing/">grid-computing</a>
+</li>
+	<li class="cat-item cat-item-1690"><a href="https://www.fragmentoscaos.eu/category/habitacao/">Habitação</a>
+</li>
+	<li class="cat-item cat-item-1785"><a href="https://www.fragmentoscaos.eu/category/habitacao-e-territorio/">Habitação e Território</a>
+</li>
+	<li class="cat-item cat-item-891"><a href="https://www.fragmentoscaos.eu/category/historia/">História</a>
+</li>
+	<li class="cat-item cat-item-296"><a href="https://www.fragmentoscaos.eu/category/historia-da-computacao/">História da Computação</a>
+</li>
+	<li class="cat-item cat-item-312"><a href="https://www.fragmentoscaos.eu/category/historia-de-portugal/">História de Portugal</a>
+</li>
+	<li class="cat-item cat-item-914"><a href="https://www.fragmentoscaos.eu/category/historia-politica/">História e Política</a>
+</li>
+	<li class="cat-item cat-item-1245"><a href="https://www.fragmentoscaos.eu/category/historia-e-sociedade/">História e Sociedade</a>
+</li>
+	<li class="cat-item cat-item-39"><a href="https://www.fragmentoscaos.eu/category/humanidade/">humanidade</a>
+</li>
+	<li class="cat-item cat-item-527"><a href="https://www.fragmentoscaos.eu/category/humor/">Humor</a>
+</li>
+	<li class="cat-item cat-item-471"><a href="https://www.fragmentoscaos.eu/category/humor-e-satira/">Humor e Sátira</a>
+</li>
+	<li class="cat-item cat-item-732"><a href="https://www.fragmentoscaos.eu/category/imprensa-livre-2026/">Imprensa Livre 2026</a>
+</li>
+	<li class="cat-item cat-item-685"><a href="https://www.fragmentoscaos.eu/category/incendios-rurais/">Incêndios Rurais</a>
+</li>
+	<li class="cat-item cat-item-1823"><a href="https://www.fragmentoscaos.eu/category/industria/">Indústria</a>
+</li>
+	<li class="cat-item cat-item-511"><a href="https://www.fragmentoscaos.eu/category/infraestruturas/">Infra-estruturas</a>
+</li>
+	<li class="cat-item cat-item-16"><a href="https://www.fragmentoscaos.eu/category/inovacao/">Inovação</a>
+</li>
+	<li class="cat-item cat-item-833"><a href="https://www.fragmentoscaos.eu/category/inovacao-e-tecnologia/">Inovação e Tecnologia</a>
+</li>
+	<li class="cat-item cat-item-1233"><a href="https://www.fragmentoscaos.eu/category/instituicoes/">Instituições</a>
+</li>
+	<li class="cat-item cat-item-1235"><a href="https://www.fragmentoscaos.eu/category/institutions/">Institutions</a>
+</li>
+	<li class="cat-item cat-item-485"><a href="https://www.fragmentoscaos.eu/category/inteligencia-artificial/">Inteligência Artificial</a>
+</li>
+	<li class="cat-item cat-item-627"><a href="https://www.fragmentoscaos.eu/category/inteligencia-artificial-e-sociedade/">Inteligência Artificial e Sociedade</a>
+</li>
+	<li class="cat-item cat-item-706"><a href="https://www.fragmentoscaos.eu/category/interior-e-coesao-territorial/">Interior e Coesão Territorial</a>
+</li>
+	<li class="cat-item cat-item-851"><a href="https://www.fragmentoscaos.eu/category/internacional/">Internacional</a>
+</li>
+	<li class="cat-item cat-item-1362"><a href="https://www.fragmentoscaos.eu/category/investigacao/">Investigação</a>
+</li>
+	<li class="cat-item cat-item-1100"><a href="https://www.fragmentoscaos.eu/category/jornalismo/">Jornalismo</a>
+</li>
+	<li class="cat-item cat-item-419"><a href="https://www.fragmentoscaos.eu/category/justica/">Justiça</a>
+</li>
+	<li class="cat-item cat-item-1783"><a href="https://www.fragmentoscaos.eu/category/justica-e-cidadania/">Justiça e Cidadania</a>
+</li>
+	<li class="cat-item cat-item-124"><a href="https://www.fragmentoscaos.eu/category/justica-e-democracia/">Justiça e Democracia</a>
+</li>
+	<li class="cat-item cat-item-746"><a href="https://www.fragmentoscaos.eu/category/juventude/">Juventude</a>
+</li>
+	<li class="cat-item cat-item-25"><a href="https://www.fragmentoscaos.eu/category/kablink/">Kablink</a>
+</li>
+	<li class="cat-item cat-item-30"><a href="https://www.fragmentoscaos.eu/category/knowledgeware/">Knowledgeware</a>
+</li>
+	<li class="cat-item cat-item-271"><a href="https://www.fragmentoscaos.eu/category/lancamentos/">Lançamentos</a>
+</li>
+	<li class="cat-item cat-item-342"><a href="https://www.fragmentoscaos.eu/category/liberdade-de-imprensa/">Liberdade de Imprensa</a>
+</li>
+	<li class="cat-item cat-item-7"><a href="https://www.fragmentoscaos.eu/category/linux/">Linux</a>
+</li>
+	<li class="cat-item cat-item-6"><a href="https://www.fragmentoscaos.eu/category/computacao-nuvem-cloud-computing-virtualizacao-vmware-xen-kvm-linux-open-source-data-center/">Linux Open-Source Data-Center</a>
+</li>
+	<li class="cat-item cat-item-305"><a href="https://www.fragmentoscaos.eu/category/literacia/">Literacia</a>
+</li>
+	<li class="cat-item cat-item-289"><a href="https://www.fragmentoscaos.eu/category/livros/">Livros</a>
+</li>
+	<li class="cat-item cat-item-9"><a href="https://www.fragmentoscaos.eu/category/mainframes/">Mainframes</a>
+</li>
+	<li class="cat-item cat-item-258"><a href="https://www.fragmentoscaos.eu/category/manifesto/">Manifesto</a>
+</li>
+	<li class="cat-item cat-item-262"><a href="https://www.fragmentoscaos.eu/category/manifestos/">Manifestos</a>
+</li>
+	<li class="cat-item cat-item-254"><a href="https://www.fragmentoscaos.eu/category/manipulacao-da-verdade/">Manipulação da verdade</a>
+</li>
+	<li class="cat-item cat-item-741"><a href="https://www.fragmentoscaos.eu/category/media/">Media</a>
+</li>
+	<li class="cat-item cat-item-787"><a href="https://www.fragmentoscaos.eu/category/media-e-democracia/">Media e Democracia</a>
+</li>
+	<li class="cat-item cat-item-256"><a href="https://www.fragmentoscaos.eu/category/mediocridade/">Mediocridade</a>
+</li>
+	<li class="cat-item cat-item-568"><a href="https://www.fragmentoscaos.eu/category/memoria-e-humanismo/">Memória e Humanismo</a>
+</li>
+	<li class="cat-item cat-item-1066"><a href="https://www.fragmentoscaos.eu/category/memoria-tecnologica/">Memória Tecnológica</a>
+</li>
+	<li class="cat-item cat-item-320"><a href="https://www.fragmentoscaos.eu/category/memorias/">Memórias</a>
+</li>
+	<li class="cat-item cat-item-19"><a href="https://www.fragmentoscaos.eu/category/mobile-android/">Mobile Android</a>
+</li>
+	<li class="cat-item cat-item-1216"><a href="https://www.fragmentoscaos.eu/category/mundo/">Mundo</a>
+</li>
+	<li class="cat-item cat-item-144"><a href="https://www.fragmentoscaos.eu/category/nepotismo/">Nepotismo</a>
+</li>
+	<li class="cat-item cat-item-1185"><a href="https://www.fragmentoscaos.eu/category/neurociencia/">Neurociência</a>
+</li>
+	<li class="cat-item cat-item-1581"><a href="https://www.fragmentoscaos.eu/category/neurociencia-filosofia/">Neurociência &amp; Filosofia</a>
+</li>
+	<li class="cat-item cat-item-1801"><a href="https://www.fragmentoscaos.eu/category/noticias/">Noticias</a>
+</li>
+	<li class="cat-item cat-item-250"><a href="https://www.fragmentoscaos.eu/category/novas-formas-donesticar-opiniao/">Novas formas domesticar opiniões</a>
+</li>
+	<li class="cat-item cat-item-42"><a href="https://www.fragmentoscaos.eu/category/o-furo-e-ja-amanha/">O futuro é já amanhã</a>
+</li>
+	<li class="cat-item cat-item-13"><a href="https://www.fragmentoscaos.eu/category/open-source/">open-source</a>
+</li>
+	<li class="cat-item cat-item-882"><a href="https://www.fragmentoscaos.eu/category/opiniao/">Opinião</a>
+</li>
+	<li class="cat-item cat-item-280"><a href="https://www.fragmentoscaos.eu/category/pais-de-desigualdades-e-injustica/">País de Desigualdades e Injustiça</a>
+</li>
+	<li class="cat-item cat-item-20"><a href="https://www.fragmentoscaos.eu/category/partilha/">Partilha</a>
+</li>
+	<li class="cat-item cat-item-1419"><a href="https://www.fragmentoscaos.eu/category/patrimonio/">Património</a>
+</li>
+	<li class="cat-item cat-item-267"><a href="https://www.fragmentoscaos.eu/category/pedinte-da-europa/">Pedinte da Europa</a>
+</li>
+	<li class="cat-item cat-item-968"><a href="https://www.fragmentoscaos.eu/category/pensamento-critico/">Pensamento Crítico</a>
+</li>
+	<li class="cat-item cat-item-735"><a href="https://www.fragmentoscaos.eu/category/pensoes/">Pensões</a>
+</li>
+	<li class="cat-item cat-item-270"><a href="https://www.fragmentoscaos.eu/category/perguntas-pessoais-ao-universo/">Perguntas pessoais ao Universo</a>
+</li>
+	<li class="cat-item cat-item-298"><a href="https://www.fragmentoscaos.eu/category/pobreza-miseravel/">Pobreza miserável</a>
+</li>
+	<li class="cat-item cat-item-1794"><a href="https://www.fragmentoscaos.eu/category/poesia/">Poesia</a>
+</li>
+	<li class="cat-item cat-item-268"><a href="https://www.fragmentoscaos.eu/category/politica/">Política</a>
+</li>
+	<li class="cat-item cat-item-1756"><a href="https://www.fragmentoscaos.eu/category/pol-tica/">Política</a>
+</li>
+	<li class="cat-item cat-item-1740"><a href="https://www.fragmentoscaos.eu/category/politica-e-cidadania/">Política e Cidadania</a>
+</li>
+	<li class="cat-item cat-item-354"><a href="https://www.fragmentoscaos.eu/category/politica-e-sociedade/">Política e Sociedade</a>
+</li>
+	<li class="cat-item cat-item-1761"><a href="https://www.fragmentoscaos.eu/category/pol-tica-e-sociedade/">Política e Sociedade</a>
+</li>
+	<li class="cat-item cat-item-60"><a href="https://www.fragmentoscaos.eu/category/politica-internacional/">Política Internacional</a>
+</li>
+	<li class="cat-item cat-item-642"><a href="https://www.fragmentoscaos.eu/category/politica-nacional/">Política Nacional</a>
+</li>
+	<li class="cat-item cat-item-1644"><a href="https://www.fragmentoscaos.eu/category/politica-portuguesa/">Política Portuguesa</a>
+</li>
+	<li class="cat-item cat-item-1459"><a href="https://www.fragmentoscaos.eu/category/politica-publica/">Política Pública</a>
+</li>
+	<li class="cat-item cat-item-1110"><a href="https://www.fragmentoscaos.eu/category/politics/">Politics</a>
+</li>
+	<li class="cat-item cat-item-300"><a href="https://www.fragmentoscaos.eu/category/portugal/">Portugal</a>
+</li>
+	<li class="cat-item cat-item-938"><a href="https://www.fragmentoscaos.eu/category/portugal-na-encruzilhada/">Portugal na Encruzilhada</a>
+</li>
+	<li class="cat-item cat-item-283"><a href="https://www.fragmentoscaos.eu/category/produtividade-e-inovacao/">Produtividade e inovação</a>
+</li>
+	<li class="cat-item cat-item-1479"><a href="https://www.fragmentoscaos.eu/category/psicologia-social/">Psicologia Social</a>
+</li>
+	<li class="cat-item cat-item-49"><a href="https://www.fragmentoscaos.eu/category/recursos-humanos/">Recursos Humanos</a>
+</li>
+	<li class="cat-item cat-item-2"><a href="https://www.fragmentoscaos.eu/category/colaboracao-partilha-open-source-criatividade-inovacao-redes-sociais-social-web-factor/">Redes-Sociais Social-Web-Factor</a>
+</li>
+	<li class="cat-item cat-item-370"><a href="https://www.fragmentoscaos.eu/category/reflexao/">Reflexão</a>
+</li>
+	<li class="cat-item cat-item-515"><a href="https://www.fragmentoscaos.eu/category/reflexoes/">Reflexões</a>
+</li>
+	<li class="cat-item cat-item-1627"><a href="https://www.fragmentoscaos.eu/category/reforma-do-estado/">Reforma do Estado</a>
+</li>
+	<li class="cat-item cat-item-1451"><a href="https://www.fragmentoscaos.eu/category/robotica/">Robótica</a>
+</li>
+	<li class="cat-item cat-item-466"><a href="https://www.fragmentoscaos.eu/category/satira/">Sátira</a>
+</li>
+	<li class="cat-item cat-item-246"><a href="https://www.fragmentoscaos.eu/category/satira-politica/">Sátira Política</a>
+</li>
+	<li class="cat-item cat-item-752"><a href="https://www.fragmentoscaos.eu/category/saude/">Saúde</a>
+</li>
+	<li class="cat-item cat-item-304"><a href="https://www.fragmentoscaos.eu/category/saude-3-0/">Saúde 3.0</a>
+</li>
+	<li class="cat-item cat-item-1402"><a href="https://www.fragmentoscaos.eu/category/security/">Security</a>
+</li>
+	<li class="cat-item cat-item-1229"><a href="https://www.fragmentoscaos.eu/category/seguranca/">Segurança</a>
+</li>
+	<li class="cat-item cat-item-306"><a href="https://www.fragmentoscaos.eu/category/seguranca-em-it/">Segurança em IT</a>
+</li>
+	<li class="cat-item cat-item-734"><a href="https://www.fragmentoscaos.eu/category/seguranca-social/">Segurança Social</a>
+</li>
+	<li class="cat-item cat-item-38"><a href="https://www.fragmentoscaos.eu/category/singularidades/">singularidades</a>
+</li>
+	<li class="cat-item cat-item-11"><a href="https://www.fragmentoscaos.eu/category/vmware/">Sistemas Operativos</a>
+</li>
+	<li class="cat-item cat-item-295"><a href="https://www.fragmentoscaos.eu/category/soberania-digital/">Soberania Digital</a>
+</li>
+	<li class="cat-item cat-item-726"><a href="https://www.fragmentoscaos.eu/category/soberania-tecnologica/">Soberania tecnológica</a>
+</li>
+	<li class="cat-item cat-item-26"><a href="https://www.fragmentoscaos.eu/category/social-networking/">Social Networking</a>
+</li>
+	<li class="cat-item cat-item-1154"><a href="https://www.fragmentoscaos.eu/category/social-security/">Social Security</a>
+</li>
+	<li class="cat-item cat-item-361"><a href="https://www.fragmentoscaos.eu/category/sociedade/">Sociedade</a>
+</li>
+	<li class="cat-item cat-item-1814"><a href="https://www.fragmentoscaos.eu/category/sociedade-e-democracia/">Sociedade e Democracia</a>
+</li>
+	<li class="cat-item cat-item-40"><a href="https://www.fragmentoscaos.eu/category/sociedade-e-politica/">Sociedade e politica</a>
+</li>
+	<li class="cat-item cat-item-58"><a href="https://www.fragmentoscaos.eu/category/sociologia/">Sociologia</a>
+</li>
+	<li class="cat-item cat-item-1883"><a href="https://www.fragmentoscaos.eu/category/softelabs/">SofteLabs</a>
+</li>
+	<li class="cat-item cat-item-34"><a href="https://www.fragmentoscaos.eu/category/software/">Software</a>
+</li>
+	<li class="cat-item cat-item-22"><a href="https://www.fragmentoscaos.eu/category/team-collaboration/">Team Collaboration</a>
+</li>
+	<li class="cat-item cat-item-364"><a href="https://www.fragmentoscaos.eu/category/tecnologia/">Tecnologia</a>
+</li>
+	<li class="cat-item cat-item-462"><a href="https://www.fragmentoscaos.eu/category/tecnologia-e-inovacao/">Tecnologia e Inovação</a>
+</li>
+	<li class="cat-item cat-item-790"><a href="https://www.fragmentoscaos.eu/category/tecnologia-e-redes/">Tecnologia e Redes</a>
+</li>
+	<li class="cat-item cat-item-386"><a href="https://www.fragmentoscaos.eu/category/tecnologia-e-sociedade/">Tecnologia e Sociedade</a>
+</li>
+	<li class="cat-item cat-item-472"><a href="https://www.fragmentoscaos.eu/category/tecnologia-e-trabalho/">Tecnologia e Trabalho</a>
+</li>
+	<li class="cat-item cat-item-51"><a href="https://www.fragmentoscaos.eu/category/tecnologias/">Tecnologias</a>
+</li>
+	<li class="cat-item cat-item-50"><a href="https://www.fragmentoscaos.eu/category/tecnologias-it/">Tecnologias IT</a>
+</li>
+	<li class="cat-item cat-item-21"><a href="https://www.fragmentoscaos.eu/category/thin-client/">Telecomunicações</a>
+</li>
+	<li class="cat-item cat-item-251"><a href="https://www.fragmentoscaos.eu/category/totalitarismo/">Totalitarismo</a>
+</li>
+	<li class="cat-item cat-item-843"><a href="https://www.fragmentoscaos.eu/category/trabalho/">Trabalho</a>
+</li>
+	<li class="cat-item cat-item-797"><a href="https://www.fragmentoscaos.eu/category/trabalho-e-lideranca/">Trabalho e Liderança</a>
+</li>
+	<li class="cat-item cat-item-653"><a href="https://www.fragmentoscaos.eu/category/trabalho-e-organizacoes/">Trabalho e Organizações</a>
+</li>
+	<li class="cat-item cat-item-705"><a href="https://www.fragmentoscaos.eu/category/transportes/">Transportes</a>
+</li>
+	<li class="cat-item cat-item-1174"><a href="https://www.fragmentoscaos.eu/category/turismo/">Turismo</a>
+</li>
+	<li class="cat-item cat-item-765"><a href="https://www.fragmentoscaos.eu/category/ucrania/">Ucrânia</a>
+</li>
+	<li class="cat-item cat-item-725"><a href="https://www.fragmentoscaos.eu/category/uniao-europeia/">União Europeia</a>
+</li>
+	<li class="cat-item cat-item-43"><a href="https://www.fragmentoscaos.eu/category/universo-e-tecnologia-espacial/">Universo e Tecnologia espacial</a>
+</li>
+	<li class="cat-item cat-item-122"><a href="https://www.fragmentoscaos.eu/category/utopia/">Utopia</a>
+</li>
+	<li class="cat-item cat-item-12"><a href="https://www.fragmentoscaos.eu/category/virtualizacao/">virtualização</a>
+</li>
+	<li class="cat-item cat-item-35"><a href="https://www.fragmentoscaos.eu/category/web-enabled/">web-enabled</a>
+</li>
+</ul></div></div></div>	</aside>
+</div>
+</div>
+
+</div><!-- .page-content -->
+
+<!-- Page Footer -->
+<footer id="page-footer" class="clear-fix">
+    
+    <!-- Scroll Top Button -->
+        <span class="scrolltop">
+    <i class="fa-solid fa-angle-up"></i>
+    </span>
+    
+    <div class="page-footer-inner boxed-wrapper">
+
+    <!-- Footer Widgets -->
+    
+    <div class="footer-copyright">
+        <div class="copyright-info">
+                </div>
+
+                
+        <div class="credit">
+            Tema Ashe por <a href="https://wp-royal-themes.com/"><a href="https://wp-royal-themes.com/">WP Royal</a></a>.        </div>
+
+    </div>
+
+    </div><!-- .boxed-wrapper -->
+
+</footer><!-- #page-footer -->
+
+</div><!-- #page-wrap -->
+
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/ashe/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<a href="https://www.fragmentoscaos.eu/blog-fragmentos-do-caos/" class="fc-contact-button">Contactos</a>        <div id="fccp-root" class="fccp-root" aria-live="polite">
+            <div id="fccp-banner" class="fccp-banner" hidden>
+                <div class="fccp-inner">
+                    <div class="fccp-text-wrap">
+                        <div class="fccp-title">Privacidade e cookies</div>
+                        <div class="fccp-text">Este site usa cookies estritamente necessários e, caso o autorize, cookies opcionais para estatísticas. Pode aceitar, recusar ou gerir preferências.</div>
+                        <div class="fccp-links">
+                                                                                </div>
+                    </div>
+                    <div class="fccp-actions">
+                        <button type="button" class="fccp-btn fccp-btn-light" data-fccp-action="reject-all">Recusar opcionais</button>
+                        <button type="button" class="fccp-btn fccp-btn-light" data-fccp-action="open-preferences">Preferências</button>
+                        <button type="button" class="fccp-btn fccp-btn-primary" data-fccp-action="accept-all">Aceitar tudo</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="fccp-modal" class="fccp-modal" hidden>
+                <div class="fccp-modal-backdrop" data-fccp-action="close-modal"></div>
+                <div class="fccp-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="fccp-modal-title">
+                    <div class="fccp-modal-header">
+                        <h3 id="fccp-modal-title">Preferências de privacidade</h3>
+                        <button type="button" class="fccp-close" aria-label="Fechar" data-fccp-action="close-modal">×</button>
+                    </div>
+                    <div class="fccp-modal-body">
+                        <p>Pode escolher que categorias de cookies opcionais autoriza neste site. Os cookies necessários permanecem activos por serem essenciais ao funcionamento básico.</p>
+
+                        <label class="fccp-toggle-row">
+                            <span>
+                                <strong>Necessários</strong><br>
+                                <small>Essenciais para segurança, preferências mínimas e funcionamento do site.</small>
+                            </span>
+                            <input type="checkbox" checked disabled>
+                        </label>
+
+                        <label class="fccp-toggle-row">
+                            <span>
+                                <strong>Estatísticos</strong><br>
+                                <small>Medição de tráfego e estatísticas de utilização, quando configuradas.</small>
+                            </span>
+                            <input type="checkbox" id="fccp-analytics-toggle">
+                        </label>
+
+                        <label class="fccp-toggle-row">
+                            <span>
+                                <strong>Marketing</strong><br>
+                                <small>Cookies para conteúdos externos, campanhas ou funcionalidades de terceiros.</small>
+                            </span>
+                            <input type="checkbox" id="fccp-marketing-toggle">
+                        </label>
+                    </div>
+                    <div class="fccp-modal-footer">
+                        <button type="button" class="fccp-btn fccp-btn-light" data-fccp-action="reject-all">Recusar opcionais</button>
+                        <button type="button" class="fccp-btn fccp-btn-primary" data-fccp-action="save-preferences">Guardar preferências</button>
+                    </div>
+                </div>
+            </div>
+
+            <button id="fccp-floating-button" class="fccp-floating-button" type="button" hidden data-fccp-action="open-preferences">
+                Preferências de privacidade            </button>
+        </div>
+        		<div id="fc-newsletter-root" class="fc-newsletter-root">
+			<button type="button" class="fc-newsletter-trigger" aria-controls="fc-newsletter-dialog" aria-expanded="false">
+				<span aria-hidden="true">✉</span>
+				Subscreva NEWS			</button>
+
+			<div id="fc-newsletter-dialog" class="fc-newsletter-dialog" role="dialog" aria-modal="true" aria-labelledby="fc-newsletter-title" hidden>
+				<div class="fc-newsletter-card">
+					<button type="button" class="fc-newsletter-close" aria-label="Fechar">×</button>
+					<p class="fc-newsletter-kicker">FRAGMENTOS DO CAOS</p>
+					<h2 id="fc-newsletter-title">Subscreva as nossas NEWS</h2>
+					<p class="fc-newsletter-intro">Receba no seu email as novas crónicas do Fragmentos do Caos.</p>
+
+					<form class="fc-newsletter-form" novalidate>
+						<input class="fc-newsletter-honeypot" name="fc_website" type="text" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
+						<label for="fc-newsletter-email">Endereço de email</label>
+						<input id="fc-newsletter-email" name="email" type="email" autocomplete="email" required placeholder="o-seu-email@exemplo.pt">
+						<label class="fc-newsletter-consent">
+							<input name="consent" type="checkbox" value="1" required>
+							<span>Autorizo o Fragmentos do Caos a enviar-me as suas newsletters. Poderei cancelar a qualquer momento.</span>
+						</label>
+						<button type="submit" class="fc-newsletter-submit">Subscrever</button>
+						<p class="fc-newsletter-status" role="status" aria-live="polite"></p>
+											</form>
+				</div>
+			</div>
+		</div>
+		        <div id="lumenveritas-popup">
+            <div id="lumenveritas-overlay"></div>
+            <div id="lumenveritas-modal">
+                <div id="lumenveritas-header">
+                    <h2>Bem-vindo ao Fragmentos do Caos</h2>
+                    <p>Antes de entrares, lê a nossa chama moral.</p>
+                </div>
+                <button id="lumenveritas-close">&times;</button>
+                <iframe src="https://fasgoncalves.github.io/fragmentoscaos-html/Paginas/Lema_Fragmentos_do_Caos.html"
+        width="100%" height="100%" frameborder="0"
+        style="border:none; border-radius:12px; overflow:auto;"></iframe>
+
+           </div>
+        </div>
+        <div id="lumenveritas-glow"></div>
+    
+    <style>
+        #tradutor-botao {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 12px 18px;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            z-index: 9998;
+            box-shadow: 0px 4px 6px rgba(0,0,0,0.2);
+        }
+        #google_translate_element {
+            position: fixed;
+            top: 60px;
+            left: 20px;
+            z-index: 9999;
+            display: none;
+            background: white;
+            padding: 8px;
+            border-radius: 6px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+    </style>
+    <div id="google_translate_element"></div>
+    <button id="tradutor-botao" onclick="document.getElementById('google_translate_element').style.display = 'block'; this.style.display = 'none';">🌍 Traduzir</button>
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: "pt",
+                includedLanguages: "en,fr,es,it",
+                layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+            }, "google_translate_element");
+        }
+    </script><script id="fc-contact-js-js" src="https://www.fragmentoscaos.eu/wp-content/plugins/fc-contact-form/js/contact.js"></script>
+<script id="fccp-script-js-extra">
+var FCCP_DATA = {"cookieName":"fccp_consent","version":"1.0.0","labels":{"saved":"As suas prefer\u00eancias de privacidade foram guardadas.","close":"Fechar"},"settings":{"showFloatingButton":true,"footerLinkLabel":"Prefer\u00eancias de privacidade"}};
+//# sourceURL=fccp-script-js-extra
+</script>
+<script id="fccp-script-js" src="https://www.fragmentoscaos.eu/wp-content/plugins/fc-cookie-privacy-plugin/assets/js/fccp.js?ver=1.0.0"></script>
+<script id="fc-newsletter-js-extra">
+var FCNewsletter = {"ajaxUrl":"https://www.fragmentoscaos.eu/wp-admin/admin-ajax.php","nonce":"1cb81a169c","intro":"Receba no seu email as novas cr\u00f3nicas do Fragmentos do Caos.","privacyUrl":"","labels":{"success":"Subscri\u00e7\u00e3o efectuada. Obrigado por acompanhar o Fragmentos do Caos.","error":"N\u00e3o foi poss\u00edvel concluir a subscri\u00e7\u00e3o. Tente novamente."}};
+//# sourceURL=fc-newsletter-js-extra
+</script>
+<script id="fc-newsletter-js" src="https://www.fragmentoscaos.eu/wp-content/plugins/fc-newsletter/assets/fc-newsletter.js?ver=1.0.3"></script>
+<script id="fc-subscription-js-js" src="https://www.fragmentoscaos.eu/wp-content/plugins/fc-subscription-form-final/js/contact.js"></script>
+<script id="fc-uo-tracker-js-before">
+window.fcUO={"endpoint":"https:\/\/www.fragmentoscaos.eu\/wp-admin\/admin-ajax.php","intervalMs":30000};
+//# sourceURL=fc-uo-tracker-js-before
+</script>
+<script id="fc-uo-tracker-js" src="https://www.fragmentoscaos.eu/wp-content/plugins/fc-utilizadores-online/assets/tracker.js?ver=1.0.0"></script>
+<script id="fc-vrc-v1-tracker-js-before">
+window.fcVRC={"endpoint":"https:\/\/www.fragmentoscaos.eu\/wp-admin\/admin-ajax.php"};
+//# sourceURL=fc-vrc-v1-tracker-js-before
+</script>
+<script id="fc-vrc-v1-tracker-js" src="https://www.fragmentoscaos.eu/wp-content/plugins/fc-visitantes-reais-cards/assets/tracker.js?ver=1.2.1"></script>
+<script id="lumenveritas-popup-js-js" src="https://www.fragmentoscaos.eu/wp-content/plugins/lumen-veritas/js/popup.js"></script>
+<script id="pulse-visit-js-extra">
+var pulseVisit = {"ajaxUrl":"/wp-admin/admin-ajax.php"};
+//# sourceURL=pulse-visit-js-extra
+</script>
+<script id="pulse-visit-js" src="https://www.fragmentoscaos.eu/wp-content/plugins/pulse-analytics/js/pulse.heartbeat.js?ver=3.6.5"></script>
+<script id="google-translate-js" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<script id="ashe-plugins-js" src="https://www.fragmentoscaos.eu/wp-content/themes/ashe/assets/js/custom-plugins.js?ver=1.8.2"></script>
+<script id="ashe-custom-scripts-js" src="https://www.fragmentoscaos.eu/wp-content/themes/ashe/assets/js/custom-scripts.js?ver=1.9.7"></script>
+<script id="heateor_sss_sharing_js-js-before">
+function heateorSssLoadEvent(e) {var t=window.onload;if (typeof window.onload!="function") {window.onload=e}else{window.onload=function() {t();e()}}};	var heateorSssSharingAjaxUrl = 'https://www.fragmentoscaos.eu/wp-admin/admin-ajax.php', heateorSssCloseIconPath = 'https://www.fragmentoscaos.eu/wp-content/plugins/sassy-social-share/public/../images/close.png', heateorSssPluginIconPath = 'https://www.fragmentoscaos.eu/wp-content/plugins/sassy-social-share/public/../images/logo.png', heateorSssHorizontalSharingCountEnable = 0, heateorSssVerticalSharingCountEnable = 0, heateorSssSharingOffset = -10; var heateorSssMobileStickySharingEnabled = 0;var heateorSssCopyLinkMessage = "Link copied.";var heateorSssUrlCountFetched = [], heateorSssSharesText = 'Shares', heateorSssShareText = 'Share';function heateorSssPopup(e) {window.open(e,"popUpWindow","height=400,width=600,left=400,top=100,resizable,scrollbars,toolbar=0,personalbar=0,menubar=no,location=no,directories=no,status")}
+//# sourceURL=heateor_sss_sharing_js-js-before
+</script>
+<script id="heateor_sss_sharing_js-js" src="https://www.fragmentoscaos.eu/wp-content/plugins/sassy-social-share/public/js/sassy-social-share-public.js?ver=3.3.79"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://www.fragmentoscaos.eu/wp-includes/js/wp-emoji-release.min.js?ver=7.2"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const o=JSON.parse(t.text),s=(window._wpemojiSettings=o,"wpEmojiSettingsSupports"),i=["flag","emoji"];function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function f(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\udec8")}}function l(e,t,n,r){let a;if(!(a=("undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0})))throw new Error("Unable to obtain a 2D context for the emoji support tests.");a.textBaseline="top",a.font="600 32px Arial";const o={};return e.forEach(e=>{o[e]=t(a,e,n,r)}),o}function g(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}o.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{var e=function(){try{var e=sessionStorage.getItem(s);if(null===e)return null;var t=JSON.parse(e);if("object"==typeof t&&"number"==typeof t.timestamp&&(new Date).valueOf()<t.timestamp+604800&&"object"==typeof t.supportTests)return t.supportTests}catch(e){}return null}();if(e)t(e);else{if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&"function"==typeof URL.createObjectURL&&"undefined"!=typeof Blob)try{var n="postMessage("+l.toString()+"("+[JSON.stringify(i),u.toString(),p.toString(),f.toString()].join(",")+"));",r=new Blob([n],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{c(e.data),a.terminate(),t(e.data)})}catch(e){}e=l(i,u,p,f);c(e),t(e)}}).then(e=>{for(const a in e){var t=a,n=e[t];o.supports[t]=n,o.supports.everything=o.supports.everything&&n,"flag"!==t&&(o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&n)}var r;o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&!o.supports.flag,o.supports.everything||((r=o.source||{}).concatemoji?g(r.concatemoji):r.wpemoji&&r.twemoji&&(g(r.twemoji),g(r.wpemoji)))});
+//# sourceURL=https://www.fragmentoscaos.eu/wp-includes/js/wp-emoji-loader.min.js
+</script>
+
+</body>
+</html>
+<!-- Dynamic page generated in 0.872 seconds. -->
+<!-- Cached page generated by WP-Super-Cache on 2026-12-12 08:11:05 -->
+
+<!-- super cache -->
